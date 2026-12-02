@@ -1,0 +1,20 @@
+# Halaman HTML selalu dicek ulang ke server, supaya perubahan langsung terlihat pengunjung
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html?)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  # Skrip dan gaya: simpan sebentar, lalu cek ulang
+  <FilesMatch "\.(js|mjs|css)$">
+    Header set Cache-Control "public, max-age=3600, must-revalidate"
+  </FilesMatch>
+  # Gambar, video, font: jarang berubah
+  <FilesMatch "\.(png|jpe?g|webp|gif|svg|ico|mp4|webm|woff2?)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
+
+# File pengembangan tidak perlu bisa dibuka publik
+<FilesMatch "^(CLAUDE\.md|serve\.mjs|screenshot\.mjs|package(-lock)?\.json|\.gitignore)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/tools(/|$)
