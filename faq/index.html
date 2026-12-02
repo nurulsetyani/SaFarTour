@@ -475,12 +475,14 @@
     // Tandai kategori yang sedang dibaca; buka jawaban jika dibuka lewat tautan #pertanyaan
     (function () {
       const chips = [...document.querySelectorAll('.chip')];
+      const row = document.querySelector('.chips-in');
       const io = new IntersectionObserver(entries => {
         entries.forEach(en => {
           if (!en.isIntersecting) return;
           chips.forEach(c => c.setAttribute('aria-current', String(c.getAttribute('href') === '#' + en.target.id)));
+          // Geser baris kategori secara horizontal saja, tanpa ikut menggulir halaman
           const cur = chips.find(c => c.getAttribute('aria-current') === 'true');
-          if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
+          if (cur) row.scrollLeft = cur.offsetLeft - (row.clientWidth - cur.offsetWidth) / 2;
         });
       }, { rootMargin: '-30% 0px -60% 0px' });
       document.querySelectorAll('.group').forEach(g => io.observe(g));
