@@ -28,72 +28,33 @@
   <!-- Section: Paket -->
   <url>
     <loc>https://salamahfarhahtt.com/#paket</loc>
-    <lastmod>2026-04-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Paket/umreg11.png</image:loc>
-      <image:title>Paket Umroh Reguler 12 Hari — Salamah Farhah Tour</image:title>
-      <image:caption>Paket Umroh Reguler dari Pangkalpinang, hotel dekat Masjidil Haram &amp; Nabawi</image:caption>
+      <image:loc>https://salamahfarhahtt.com/assets/Paket/reguler-12jan2027-pgk.jpg</image:loc>
+      <image:title>Umroh Reguler 12 Januari 2027 dari Pangkalpinang</image:title>
+      <image:caption>12 hari, Garuda Indonesia, Rp 35,1 juta per orang</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Paket/umprom11.png</image:loc>
-      <image:title>Paket Umroh Promo Berkah</image:title>
-      <image:caption>Umroh promo 9 dan 12 hari mulai Rp 24.500.000 — travel umroh murah terpercaya</image:caption>
+      <image:loc>https://salamahfarhahtt.com/assets/Paket/awal-ramadhan-13feb2027-pgk.jpg</image:loc>
+      <image:title>Umroh Awal Ramadhan 13 Februari 2027 dari Pangkalpinang</image:title>
+      <image:caption>12 hari, Garuda Indonesia &amp; Saudia, Rp 39,9 juta per orang</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://salamahfarhahtt.com/assets/Paket/awal-ramadhan-13feb2027-jkt.jpg</image:loc>
+      <image:title>Umroh Awal Ramadhan 13 Februari 2027 dari Jakarta</image:title>
+      <image:caption>12 hari, Garuda Indonesia &amp; Saudia, Rp 36,5 juta per orang</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://salamahfarhahtt.com/assets/Paket/itikaf-ramadhan-2027-jkt.jpg</image:loc>
+      <image:title>Umroh I'tikaf Ramadhan 2027 dari Jakarta</image:title>
+      <image:caption>16 hari, Lebaran di Makkah, Saudia Airlines, Rp 43,9 juta per orang</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://salamahfarhahtt.com/assets/Paket/umpriv.png</image:loc>
       <image:title>Paket Umroh Private</image:title>
       <image:caption>Umroh private untuk keluarga &amp; kelompok dengan jadwal fleksibel</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Paket/dubai.png</image:loc>
-      <image:title>Paket Umroh Plus Dubai</image:title>
-      <image:caption>Ibadah umroh + wisata Burj Khalifa &amp; Desert Safari</image:caption>
-    </image:image>
-  </url>
-
-  <!-- Section: Why Us -->
-  <url>
-    <loc>https://salamahfarhahtt.com/#why</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Section: Galeri -->
-  <url>
-    <loc>https://salamahfarhahtt.com/#galeri</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/Masjidil%20Haram%20-%20Mekkah.png</image:loc>
-      <image:title>Masjidil Haram Mekkah</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/Sai%20-%20Mekkah.png</image:loc>
-      <image:title>Sai antara Shafa dan Marwah</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/Jabal%20Rahmah%20-%20Mekkah.png</image:loc>
-      <image:title>Jabal Rahmah Mekkah</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/I%27tikaf%20Ramadhan%20-%20Madinah.png</image:loc>
-      <image:title>I'tikaf Ramadhan Madinah</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/Kereta%20Gantung%20-%20Thaif.png</image:loc>
-      <image:title>Kereta Gantung Al-Hada Thaif</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/Red%20Sea%20-%20Yanbu%20City.png</image:loc>
-      <image:title>Pantai Laut Merah Yanbu</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://salamahfarhahtt.com/assets/Galery/Jabal%20Malaikat%20-%20Badar%20City.png</image:loc>
-      <image:title>Jabal Malaikat Badar City</image:title>
     </image:image>
   </url>
 

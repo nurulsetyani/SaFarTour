@@ -142,14 +142,14 @@
         "serviceType": "Paket Umroh Reguler",
         "provider": { "@id": "https://salamahfarhahtt.com/#organization" },
         "areaServed": "Indonesia",
-        "description": "Paket umroh reguler 12 hari, hotel bintang 4 dekat Masjidil Haram & Masjid Nabawi, pembimbing bersertifikat, all-in quad, mulai Rp 30.900.000."
+        "description": "Umroh reguler 12 hari, berangkat 12 Januari 2027 dari Pangkalpinang dengan Garuda Indonesia. Hotel Sawaed Al Khayr Makkah dan Durrat Al Madinah, termasuk Tour Thaif + kereta gantung. Rp 35,1 juta per orang, DP Rp 5 juta."
       },
       {
         "@type": "Service",
-        "serviceType": "Paket Umroh Promo Berkah",
+        "serviceType": "Paket Umroh Ramadhan 2027",
         "provider": { "@id": "https://salamahfarhahtt.com/#organization" },
         "areaServed": "Indonesia",
-        "description": "Paket umroh promo 9 hari mulai Rp 24.500.000 dan 12 hari mulai Rp 26.000.000, hotel setaraf bintang 4, all-in quad."
+        "description": "Umroh Awal Ramadhan 12 hari, 13 Februari 2027, dari Pangkalpinang (Rp 39,9 juta) atau Jakarta (Rp 36,5 juta). Umroh I'tikaf Ramadhan 2027 16 hari dari Jakarta, Lebaran di Makkah, Rp 43,9 juta."
       },
       {
         "@type": "Service",
@@ -788,6 +788,118 @@
       flex-grow: 1;
     }
     .paket-card .btn-gold { width: 100%; justify-content: center; padding: 0.75rem 1rem; }
+
+
+    /* ── PAKET: kartu jadwal ── */
+    .pk-filter { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; margin-bottom: 2.25rem; }
+    .pk-chip {
+      font: inherit; font-size: 0.82rem; font-weight: 600; color: var(--body);
+      padding: 0.55rem 1.05rem; border-radius: 999px; cursor: pointer;
+      background: var(--surface); border: 1px solid var(--hairline);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s cubic-bezier(0.25,1,0.5,1);
+    }
+    .pk-chip:hover { border-color: var(--hairline-gold); color: var(--ink); }
+    .pk-chip:active { transform: scale(0.97); }
+    .pk-chip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .pk-chip[aria-pressed="true"] { background: var(--maroon); border-color: var(--maroon); color: #fff; }
+    .pk-count { font-size: 0.8rem; color: var(--muted); margin-left: 0.4rem; }
+
+    .pk-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1.4rem; align-items: stretch; }
+    .pk-card {
+      display: flex; flex-direction: column; border-radius: 18px; overflow: hidden;
+      background: var(--surface); border: 1px solid var(--hairline);
+      box-shadow: 0 2px 6px rgba(20,16,11,0.04), 0 20px 44px -24px rgba(20,16,11,0.18);
+      transition: transform 0.35s cubic-bezier(0.25,1,0.5,1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .pk-card:hover { transform: translateY(-4px); border-color: var(--hairline-gold); box-shadow: 0 2px 8px rgba(200,134,10,0.08), 0 28px 54px -24px rgba(140,26,26,0.22); }
+    .pk-card[hidden] { display: none; }
+    .paket-thumb.pk-thumb { aspect-ratio: 16 / 11; }
+    .pk-thumb img { object-position: top center; }
+    .pk-days {
+      position: absolute; left: 0.8rem; bottom: 0.8rem; z-index: 1;
+      font-size: 0.75rem; font-weight: 700; color: #fff; padding: 0.32rem 0.7rem; border-radius: 999px;
+      background: rgba(20,16,11,0.72); backdrop-filter: blur(6px);
+    }
+    .pk-body { padding: 1.15rem 1.2rem 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; flex-grow: 1; }
+    .pk-when { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.6rem; }
+    .pk-date { font-size: 0.86rem; font-weight: 700; color: var(--maroon); }
+    .pk-from { font-size: 0.8rem; color: var(--muted); }
+    .pk-title { font-family: 'Fraunces', serif; font-size: 1.28rem; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; color: var(--ink); }
+    .pk-sorot { font-size: 0.78rem; font-weight: 600; color: var(--gold); margin-top: -0.35rem; }
+    .pk-facts { display: grid; gap: 0.55rem; margin: 0.1rem 0 0; padding: 0.8rem 0 0; border-top: 1px solid var(--hairline); }
+    .pk-facts div { display: grid; gap: 0.1rem; }
+    .pk-facts dt { display: flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 600; color: var(--muted); }
+    .pk-facts dt svg { color: var(--gold); flex: none; }
+    .pk-facts dd { margin: 0 0 0 1.35rem; font-size: 0.85rem; line-height: 1.45; color: var(--ink); }
+    .pk-price { margin-top: auto; padding-top: 0.85rem; border-top: 1px solid var(--hairline); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.45rem; }
+    .pk-price-num { font-family: 'Fraunces', serif; font-size: 1.55rem; font-weight: 600; letter-spacing: -0.02em; color: var(--maroon); }
+    .pk-price-unit { font-size: 0.78rem; color: var(--muted); }
+    .pk-dp { flex-basis: 100%; font-size: 0.78rem; font-weight: 600; color: var(--body); }
+    .pk-actions { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem; }
+    .pk-actions .btn-gold { justify-content: center; padding: 0.72rem 0.9rem; font-size: 0.8rem; }
+    .pk-detail-btn {
+      font: inherit; font-size: 0.8rem; font-weight: 600; color: var(--ink); cursor: pointer;
+      padding: 0.72rem 0.95rem; border-radius: 999px; background: transparent; border: 1px solid rgba(20,16,11,0.18);
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s cubic-bezier(0.25,1,0.5,1);
+    }
+    .pk-detail-btn:hover { background: var(--gold-pale); border-color: var(--hairline-gold); }
+    .pk-detail-btn:active { transform: scale(0.97); }
+    .pk-detail-btn:focus-visible, .pk-mini-link:focus-visible, .pk-dlg-poster:focus-visible, .pk-dlg-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+    .pk-other { margin-top: 3.5rem; }
+    .pk-other-title { font-family: 'Fraunces', serif; font-size: 1.3rem; font-weight: 500; color: var(--ink); margin-bottom: 1rem; letter-spacing: -0.01em; }
+    .pk-other-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+    .pk-mini { display: grid; grid-template-columns: 96px 1fr; gap: 1rem; align-items: center; padding: 0.85rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--hairline); }
+    .paket-thumb.pk-mini-thumb { aspect-ratio: 1 / 1; border-radius: 12px; }
+    .pk-mini-title { font-weight: 700; font-size: 0.95rem; color: var(--ink); }
+    .pk-mini-desc { font-size: 0.82rem; line-height: 1.55; color: var(--muted); margin: 0.2rem 0 0.45rem; }
+    .pk-mini-link { font-size: 0.8rem; font-weight: 700; color: var(--maroon); text-decoration: none; }
+    .pk-mini-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    .pk-dialog {
+      width: min(680px, calc(100% - 1.5rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: none; border-radius: 20px;
+      background: var(--surface); color: var(--body); box-shadow: 0 30px 80px -20px rgba(20,16,11,0.45);
+    }
+    .pk-dialog::backdrop { background: rgba(20,16,11,0.55); backdrop-filter: blur(3px); }
+    .pk-dialog[open] { display: flex; flex-direction: column; animation: pkIn 0.3s cubic-bezier(0.25,1,0.5,1); }
+    @keyframes pkIn { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: none; } }
+    .pk-dlg-head { display: flex; justify-content: space-between; gap: 1rem; padding: 1.3rem 1.4rem 1rem; border-bottom: 1px solid var(--hairline); }
+    .pk-dlg-when { font-size: 0.82rem; font-weight: 700; color: var(--maroon); }
+    .pk-dlg-head h3 { font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 500; color: var(--ink); letter-spacing: -0.015em; margin-top: 0.15rem; }
+    .pk-dlg-price { font-size: 0.88rem; color: var(--body); margin-top: 0.25rem; }
+    .pk-dlg-price strong { color: var(--maroon); }
+    .pk-dlg-close { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--hairline); background: var(--surface); cursor: pointer; font-size: 1rem; color: var(--ink); }
+    .pk-dlg-close:hover { background: var(--gold-pale); }
+    .pk-dlg-body { overflow-y: auto; padding: 1.1rem 1.4rem; }
+    .pk-more-note { font-size: 0.88rem; line-height: 1.65; color: var(--body); margin-bottom: 1rem; }
+    .pk-lists { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.4rem; }
+    .pk-lists h4 { font-size: 0.85rem; font-weight: 700; color: var(--ink); margin-bottom: 0.6rem; }
+    .pk-lists ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+    .pk-lists li { display: grid; grid-template-columns: 16px 1fr; gap: 0.5rem; font-size: 0.84rem; line-height: 1.45; color: var(--body); }
+    .pk-inc svg { color: #2F7D4F; margin-top: 2px; }
+    .pk-exc svg { color: var(--maroon-soft); margin-top: 2px; }
+    .pk-dlg-foot { display: flex; gap: 0.6rem; justify-content: flex-end; padding: 1rem 1.4rem 1.2rem; border-top: 1px solid var(--hairline); }
+    .pk-dlg-foot .btn-gold { padding: 0.75rem 1.2rem; font-size: 0.84rem; }
+    .pk-dlg-poster { font: inherit; font-size: 0.84rem; font-weight: 600; padding: 0.75rem 1.1rem; border-radius: 999px; border: 1px solid rgba(20,16,11,0.18); background: transparent; color: var(--ink); cursor: pointer; }
+    .pk-dlg-poster:hover { background: var(--gold-pale); }
+
+    @media (min-width: 1181px) {
+      .pk-actions { grid-template-columns: 1fr; }
+      .pk-actions .btn-gold { order: -1; }
+    }
+    @media (max-width: 1180px) { .pk-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+    @media (max-width: 640px) {
+      .pk-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+      .pk-other-grid { grid-template-columns: 1fr; }
+      .pk-lists { grid-template-columns: 1fr; gap: 1.1rem; }
+      .pk-dlg-foot { flex-direction: column-reverse; }
+      .pk-dlg-foot .btn-gold, .pk-dlg-poster { justify-content: center; text-align: center; }
+      .pk-filter { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; margin: 0 -1.25rem 1.75rem; padding: 0 1.25rem 0.25rem; scrollbar-width: none; }
+      .pk-filter::-webkit-scrollbar { display: none; }
+      .pk-chip { flex: none; }
+      .pk-count { flex: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pk-dialog[open] { animation: none; } }
 
     /* ── WHY icons ── */
     .why-card {
@@ -1695,82 +1807,191 @@
 <section id="paket" class="sec-light" style="padding:7rem 0;">
   <div class="mesh-soft"></div>
   <div class="section-wrap" style="z-index:1;">
-    <div style="text-align:center; margin-bottom:4rem;">
+    <div style="text-align:center; margin-bottom:2.5rem;">
       <div class="eyebrow centered reveal">Paket Pilihan</div>
       <h2 class="sec-title reveal" style="margin-top:1rem;">
-        Temukan Paket <em>Terbaik</em><br>untuk Perjalanan Anda
+        Jadwal Keberangkatan<br><em>Umroh 2027</em>
       </h2>
       <p class="reveal" style="margin-top:1rem; max-width:560px; margin-left:auto; margin-right:auto; color:var(--muted); line-height:1.75; font-size:0.95rem;">
-        Pilih paket umroh murah sesuai kebutuhan &mdash; mulai dari Umroh Reguler, Umroh Promo Berkah, Umroh Private, hingga Umroh Plus Dubai. Tersedia jadwal umroh dengan biaya yang transparan. Klik gambar untuk detail atau daftar langsung via WhatsApp.
+        Bandingkan tanggal, hotel, maskapai, dan harga setiap paket. Ketuk <strong style="color:var(--ink); font-weight:600;">Lihat detail</strong> untuk fasilitas lengkap, atau daftar langsung lewat WhatsApp.
       </p>
     </div>
 
-    <div class="paket-grid" style="display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem;">
+    <div class="pk-filter reveal" role="group" aria-label="Saring paket">
+      <button type="button" class="pk-chip" data-f="semua" aria-pressed="true">Semua</button>
+      <button type="button" class="pk-chip" data-f="kota:pgk" aria-pressed="false">Dari Pangkalpinang</button>
+      <button type="button" class="pk-chip" data-f="kota:jkt" aria-pressed="false">Dari Jakarta</button>
+      <button type="button" class="pk-chip" data-f="jenis:ramadhan" aria-pressed="false">Ramadhan</button>
+      <span class="pk-count" id="pkCount" aria-live="polite">4 paket</span>
+    </div>
 
-      <div class="paket-card reveal d1">
-        <div class="paket-thumb" data-img="assets/Paket/rg11.jpg" data-title="Umrah Reguler">
-          <img src="assets/Paket/rg11.jpg" alt="Paket Umroh Reguler 12 hari Pangkalpinang — Tour Badar &amp; Yanbu, Hotel Bintang 5, Akhir September 2026" loading="lazy" decoding="async">
-          <div class="paket-zoom"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="8"/><path d="M8 11h6M11 8v6"/></svg></div>
+    <div class="pk-grid" id="pkGrid">
+      <article class="pk-card reveal d1" data-kota="pgk" data-jenis="reguler" id="paket-reguler-jan27-pgk">
+        <div class="paket-thumb pk-thumb" data-img="assets/Paket/reguler-12jan2027-pgk.jpg" data-title="Umroh Reguler 12 Januari 2027 (dari Pangkalpinang)" aria-label="Perbesar poster Umroh Reguler">
+          <img src="assets/Paket/reguler-12jan2027-pgk.jpg" alt="Poster Umroh Reguler 12 hari, 12 Januari 2027, berangkat dari Pangkalpinang, Garuda Indonesia, Rp 35,1 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <span class="pk-days">12 hari</span>
         </div>
-        <div class="paket-body">
-          <div class="paket-tag">Akhir September 2026</div>
-          <div class="paket-title">Umrah Reguler</div>
-          <p class="paket-desc">12 hari start Pangkalpinang — Tour Badar &amp; Yanbu. Hotel Snood Aiyad ★★★★★ Makkah &amp; Hotel Durrat Al Madinah. All-In Quad. Mulai 30,9 Juta/Pax, DP 5 Juta.</p>
-          <a href="#" class="btn-gold daftar-btn" data-paket="Umrah Reguler" data-img="assets/Paket/rg11.jpg">
-            Daftar Sekarang
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
+        <div class="pk-body">
+          <div class="pk-when">
+            <span class="pk-date">12 Januari 2027</span>
+            <span class="pk-from">dari Pangkalpinang</span>
+          </div>
+          <h3 class="pk-title">Umroh Reguler</h3>
+          <p class="pk-sorot">Gratis Tour Thaif + kereta gantung</p>
+          <dl class="pk-facts">
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Maskapai</dt><dd>Garuda Indonesia</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Makkah</dt><dd>Sawaed Al Khayr, 7 malam</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Madinah</dt><dd>Durrat Al Madinah, 3 malam</dd></div>
+          </dl>
+          <div class="pk-price">
+            <span class="pk-price-num">Rp 35,1 juta</span>
+            <span class="pk-price-unit">per orang</span>
+            <span class="pk-dp">DP Rp 5 juta</span>
+          </div>
+          <div class="pk-actions">
+            <button type="button" class="pk-detail-btn" aria-haspopup="dialog">Lihat detail</button>
+            <a href="#" class="btn-gold daftar-btn" data-paket="Umroh Reguler 12 Januari 2027 (dari Pangkalpinang)" data-img="assets/Paket/reguler-12jan2027-pgk.jpg">Daftar via WhatsApp</a>
+          </div>
+          <div class="pk-more" hidden>
+            <p class="pk-more-note">Umroh wajib 1x + umroh sunnah/badal 2x. Makan fullboard di Makkah dan Madinah.</p>
+            <div class="pk-lists">
+              <div><h4>Sudah termasuk</h4><ul class="pk-inc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Visa umroh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Asuransi perjalanan + Siskopatuh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tiket Pangkalpinang–Jeddah PP</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bagasi 2 pcs / 23 kg</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Handling bandara</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Muthowwif</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tour leader</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Manasik</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Air zamzam 5 liter</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>City tour Makkah + Museum Wahyu</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>City tour Madinah</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Makan fullboard</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hotel Jakarta</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hotel Makkah &amp; Madinah</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Transportasi (bus/minibus/mobil)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Perlengkapan</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tour Thaif + kereta gantung</span></li></ul></div>
+              <div><h4>Belum termasuk</h4><ul class="pk-exc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Keperluan pribadi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Kelebihan bagasi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Pembuatan paspor</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Vaksin meningitis</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Vaksin polio</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Keperluan di luar paket</span></li></ul></div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="pk-card reveal d2" data-kota="pgk" data-jenis="ramadhan" id="paket-awal-ramadhan-pgk">
+        <div class="paket-thumb pk-thumb" data-img="assets/Paket/awal-ramadhan-13feb2027-pgk.jpg" data-title="Umroh Awal Ramadhan 13 Februari 2027 (dari Pangkalpinang)" aria-label="Perbesar poster Umroh Awal Ramadhan">
+          <img src="assets/Paket/awal-ramadhan-13feb2027-pgk.jpg" alt="Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Pangkalpinang, Garuda Indonesia &amp; Saudia, Rp 39,9 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <span class="pk-days">12 hari</span>
+        </div>
+        <div class="pk-body">
+          <div class="pk-when">
+            <span class="pk-date">13 Februari 2027</span>
+            <span class="pk-from">dari Pangkalpinang</span>
+          </div>
+          <h3 class="pk-title">Umroh Awal Ramadhan</h3>
+          
+          <dl class="pk-facts">
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Maskapai</dt><dd>Garuda Indonesia &amp; Saudia</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Makkah</dt><dd>Jada Ajyad atau setaraf</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Madinah</dt><dd>Hayyat International atau setaraf</dd></div>
+          </dl>
+          <div class="pk-price">
+            <span class="pk-price-num">Rp 39,9 juta</span>
+            <span class="pk-price-unit">per orang</span>
+            <span class="pk-dp">DP Rp 5 juta</span>
+          </div>
+          <div class="pk-actions">
+            <button type="button" class="pk-detail-btn" aria-haspopup="dialog">Lihat detail</button>
+            <a href="#" class="btn-gold daftar-btn" data-paket="Umroh Awal Ramadhan 13 Februari 2027 (dari Pangkalpinang)" data-img="assets/Paket/awal-ramadhan-13feb2027-pgk.jpg">Daftar via WhatsApp</a>
+          </div>
+          <div class="pk-more" hidden>
+            <p class="pk-more-note">Makan fullboard. City tour Makkah dan Madinah.</p>
+            <div class="pk-lists">
+              <div><h4>Sudah termasuk</h4><ul class="pk-inc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Visa umroh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Asuransi perjalanan + Siskopatuh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tiket Pangkalpinang–Jeddah PP</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bagasi Pangkalpinang–Jakarta–Jeddah PP</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Handling bandara</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Muthowwif</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tour leader</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Manasik</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Air zamzam 5 liter</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>City tour Makkah + Madinah</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Makan fullboard</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Transportasi (bus/minibus/mobil)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Perlengkapan</span></li></ul></div>
+              <div><h4>Belum termasuk</h4><ul class="pk-exc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Keperluan pribadi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Kelebihan bagasi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Pembuatan paspor</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Force majeure</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Vaksin meningitis</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Vaksin polio</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Keperluan di luar paket</span></li></ul></div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="pk-card reveal d3" data-kota="jkt" data-jenis="ramadhan" id="paket-awal-ramadhan-jkt">
+        <div class="paket-thumb pk-thumb" data-img="assets/Paket/awal-ramadhan-13feb2027-jkt.jpg" data-title="Umroh Awal Ramadhan 13 Februari 2027 (dari Jakarta)" aria-label="Perbesar poster Umroh Awal Ramadhan">
+          <img src="assets/Paket/awal-ramadhan-13feb2027-jkt.jpg" alt="Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Jakarta, Garuda Indonesia &amp; Saudia, Rp 36,5 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <span class="pk-days">12 hari</span>
+        </div>
+        <div class="pk-body">
+          <div class="pk-when">
+            <span class="pk-date">13 Februari 2027</span>
+            <span class="pk-from">dari Jakarta</span>
+          </div>
+          <h3 class="pk-title">Umroh Awal Ramadhan</h3>
+          
+          <dl class="pk-facts">
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Maskapai</dt><dd>Garuda Indonesia &amp; Saudia</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Makkah</dt><dd>Jada Ajyad atau setaraf</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Madinah</dt><dd>Hayyat International atau setaraf</dd></div>
+          </dl>
+          <div class="pk-price">
+            <span class="pk-price-num">Rp 36,5 juta</span>
+            <span class="pk-price-unit">per orang</span>
+            <span class="pk-dp">DP Rp 5 juta</span>
+          </div>
+          <div class="pk-actions">
+            <button type="button" class="pk-detail-btn" aria-haspopup="dialog">Lihat detail</button>
+            <a href="#" class="btn-gold daftar-btn" data-paket="Umroh Awal Ramadhan 13 Februari 2027 (dari Jakarta)" data-img="assets/Paket/awal-ramadhan-13feb2027-jkt.jpg">Daftar via WhatsApp</a>
+          </div>
+          <div class="pk-more" hidden>
+            <p class="pk-more-note">Makan fullboard. City tour Makkah dan Madinah.</p>
+            <div class="pk-lists">
+              <div><h4>Sudah termasuk</h4><ul class="pk-inc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Visa umroh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Asuransi perjalanan + Siskopatuh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tiket Jakarta–Jeddah PP</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bagasi Jakarta–Jeddah PP</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Handling bandara</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Muthowwif</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tour leader</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Manasik</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Air zamzam 5 liter</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>City tour Makkah + Madinah</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Makan fullboard</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Transportasi (bus/minibus/mobil)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Perlengkapan</span></li></ul></div>
+              <div><h4>Belum termasuk</h4><ul class="pk-exc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Keperluan pribadi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Kelebihan bagasi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Pembuatan paspor</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Force majeure</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Vaksin meningitis</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Vaksin polio</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Keperluan di luar paket</span></li></ul></div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="pk-card reveal d4" data-kota="jkt" data-jenis="ramadhan" id="paket-itikaf-ramadhan-jkt">
+        <div class="paket-thumb pk-thumb" data-img="assets/Paket/itikaf-ramadhan-2027-jkt.jpg" data-title="Umroh I&#x27;tikaf Ramadhan Ramadhan 2027 (dari Jakarta)" aria-label="Perbesar poster Umroh I&#x27;tikaf Ramadhan">
+          <img src="assets/Paket/itikaf-ramadhan-2027-jkt.jpg" alt="Poster Umroh I&#x27;tikaf Ramadhan 16 hari, Ramadhan 2027, berangkat dari Jakarta, Saudia Airlines, Rp 43,9 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <span class="pk-days">16 hari</span>
+        </div>
+        <div class="pk-body">
+          <div class="pk-when">
+            <span class="pk-date">Ramadhan 2027</span>
+            <span class="pk-from">dari Jakarta</span>
+          </div>
+          <h3 class="pk-title">Umroh I&#x27;tikaf Ramadhan</h3>
+          <p class="pk-sorot">Lebaran di Makkah</p>
+          <dl class="pk-facts">
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Maskapai</dt><dd>Saudia Airlines</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Makkah</dt><dd>Elaf Diamond / Elaf Ar Rayyan (★3) atau setaraf</dd></div>
+            <div><dt><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg>Hotel Madinah</dt><dd>Kayan Al Massi / Rose Holiday (★3) atau setaraf</dd></div>
+          </dl>
+          <div class="pk-price">
+            <span class="pk-price-num">Rp 43,9 juta</span>
+            <span class="pk-price-unit">per orang</span>
+            
+          </div>
+          <div class="pk-actions">
+            <button type="button" class="pk-detail-btn" aria-haspopup="dialog">Lihat detail</button>
+            <a href="#" class="btn-gold daftar-btn" data-paket="Umroh I&#x27;tikaf Ramadhan Ramadhan 2027 (dari Jakarta)" data-img="assets/Paket/itikaf-ramadhan-2027-jkt.jpg">Daftar via WhatsApp</a>
+          </div>
+          <div class="pk-more" hidden>
+            <p class="pk-more-note">I&#x27;tikaf di bulan Ramadhan dan merayakan Idul Fitri di Makkah. Gratis sahur dan buka puasa di hotel.</p>
+            <div class="pk-lists">
+              <div><h4>Sudah termasuk</h4><ul class="pk-inc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tiket pesawat PP dari Jakarta</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Visa umroh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>City tour Madinah</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>City tour Makkah</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hotel Makkah bintang 3, gratis sahur &amp; buka puasa</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hotel Madinah bintang 3, gratis sahur &amp; buka puasa</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Handling setiap bandara</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Transportasi bus</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Muthawif kegiatan umroh</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Siskopatuh &amp; ID card</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Full perlengkapan</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Air zamzam 5 liter</span></li></ul></div>
+              <div><h4>Belum termasuk</h4><ul class="pk-exc"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Perlengkapan pribadi</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Paspor &amp; vaksin</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Upgrade tiket / hotel</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Tiket teleferik</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Force majeure</span></li></ul></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="pk-other reveal">
+      <h3 class="pk-other-title">Layanan lain</h3>
+      <div class="pk-other-grid">
+        <div class="pk-mini">
+          <div class="paket-thumb pk-mini-thumb" data-img="assets/Paket/umpriv.png" data-title="Umrah Private" aria-label="Perbesar poster Umrah Private">
+            <img src="assets/Paket/umpriv.png" alt="Paket Umroh Private, jadwal fleksibel untuk keluarga dan kelompok terbatas" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <div class="pk-mini-title">Umrah Private</div>
+            <p class="pk-mini-desc">Untuk keluarga atau kelompok terbatas. Jadwal fleksibel dengan pembimbing pribadi.</p>
+            <a href="#" class="pk-mini-link daftar-btn" data-paket="Umrah Private" data-img="assets/Paket/umpriv.png">Tanya jadwal via WhatsApp</a>
+          </div>
+        </div>
+        <div class="pk-mini">
+          <div class="paket-thumb pk-mini-thumb" data-img="assets/Paket/visa.png" data-title="Visa Umroh" aria-label="Perbesar poster Visa Umroh">
+            <img src="assets/Paket/visa.png" alt="Layanan Visa Umroh season 1448 H" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <div class="pk-mini-title">Visa Umroh</div>
+            <p class="pk-mini-desc">Season 1448 H. Mulai $137/pax, visa saja $124/pax. Paket grup mulai 35 pax.</p>
+            <a href="#" class="pk-mini-link daftar-btn" data-paket="Visa Umroh" data-img="assets/Paket/visa.png">Tanya visa via WhatsApp</a>
+          </div>
         </div>
       </div>
-
-      <div class="paket-card reveal d2">
-        <div class="paket-thumb" data-img="assets/Paket/umprom11.png" data-title="Umrah Promo Berkah">
-          <img src="assets/Paket/umprom11.png" alt="Paket Umroh Promo Berkah 9 &amp; 12 hari mulai Rp 24.500.000 — travel umroh murah terpercaya" loading="lazy" decoding="async">
-          <div class="paket-zoom"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="8"/><path d="M8 11h6M11 8v6"/></svg></div>
-        </div>
-        <div class="paket-body">
-          <div class="paket-tag">Paling Dicari</div>
-          <div class="paket-title">Umrah Promo Berkah</div>
-          <p class="paket-desc">Kesempatan istimewa meraih pahala berlipat dengan biaya lebih hemat. Fasilitas lengkap, perjalanan nyaman, dan ibadah lebih khusyuk.</p>
-          <a href="#" class="btn-gold daftar-btn" data-paket="Umrah Promo Berkah" data-img="assets/Paket/umprom11.png">
-            Daftar Sekarang
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="paket-card reveal d3">
-        <div class="paket-thumb" data-img="assets/Paket/umpriv.png" data-title="Umrah Private">
-          <img src="assets/Paket/umpriv.png" alt="Paket Umroh Private — jadwal fleksibel untuk keluarga &amp; kelompok terbatas" loading="lazy" decoding="async">
-          <div class="paket-zoom"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="8"/><path d="M8 11h6M11 8v6"/></svg></div>
-        </div>
-        <div class="paket-body">
-          <div class="paket-tag">Eksklusif</div>
-          <div class="paket-title">Umrah Private</div>
-          <p class="paket-desc">Paket Umrah privat untuk keluarga atau kelompok terbatas. Jadwal fleksibel, pembimbing personal, dan pengalaman ibadah yang khusyuk.</p>
-          <a href="#" class="btn-gold daftar-btn" data-paket="Umrah Private" data-img="assets/Paket/umpriv.png">
-            Daftar Sekarang
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="paket-card reveal d4">
-        <div class="paket-thumb" data-img="assets/Paket/visa.png" data-title="Visa Umroh">
-          <img src="assets/Paket/visa.png" alt="Visa Umroh" loading="lazy" decoding="async">
-          <div class="paket-zoom"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="8"/><path d="M8 11h6M11 8v6"/></svg></div>
-        </div>
-        <div class="paket-body">
-          <div class="paket-tag">Season 1448 H</div>
-          <div class="paket-title">Visa Umroh</div>
-          <p class="paket-desc">Start from $137/pax — Proses MOFA super cepat, quota tanpa batas, harga bersaing. Visa Only $124/pax. Tersedia pilihan paket grup mulai 35 pax.</p>
-          <a href="#" class="btn-gold daftar-btn" data-paket="Visa Umroh" data-img="assets/Paket/visa.png">
-            Daftar Sekarang
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -2460,6 +2681,77 @@ function sendToWA(e) {
     }, { rootMargin: '600px 0px' });
     io.observe(box);
   }
+</script>
+<dialog class="pk-dialog" id="pkDialog" aria-labelledby="pkDlgTitle">
+  <div class="pk-dlg-head">
+    <div>
+      <div class="pk-dlg-when" id="pkDlgWhen"></div>
+      <h3 id="pkDlgTitle"></h3>
+      <div class="pk-dlg-price" id="pkDlgPrice"></div>
+    </div>
+    <button type="button" class="pk-dlg-close" id="pkDlgClose" aria-label="Tutup detail">✕</button>
+  </div>
+  <div class="pk-dlg-body" id="pkDlgBody"></div>
+  <div class="pk-dlg-foot">
+    <button type="button" class="pk-dlg-poster" id="pkDlgPoster">Lihat poster</button>
+    <a href="#" class="btn-gold" id="pkDlgDaftar">Daftar via WhatsApp</a>
+  </div>
+</dialog>
+<script>
+/* ── PAKET: filter + detail ── */
+(function () {
+  const grid = document.getElementById('pkGrid');
+  if (!grid) return;
+  const cards = [...grid.querySelectorAll('.pk-card')];
+  const chips = [...document.querySelectorAll('.pk-chip')];
+  const count = document.getElementById('pkCount');
+  chips.forEach(chip => chip.addEventListener('click', () => {
+    chips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+    const [key, val] = chip.dataset.f.split(':');
+    let n = 0;
+    cards.forEach(card => {
+      const show = key === 'semua' || card.dataset[key] === val;
+      card.hidden = !show;
+      if (show) { n++; card.classList.add('in'); }
+    });
+    count.textContent = n + ' paket';
+  }));
+
+  const dlg = document.getElementById('pkDialog');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  const $ = id => document.getElementById(id);
+  let current = null;
+  grid.addEventListener('click', e => {
+    const btn = e.target.closest('.pk-detail-btn');
+    if (!btn) return;
+    const card = btn.closest('.pk-card');
+    current = card;
+    const when = card.querySelector('.pk-date').textContent + ', ' + card.querySelector('.pk-from').textContent +
+                 ', ' + card.querySelector('.pk-days').textContent;
+    $('pkDlgWhen').textContent = when;
+    $('pkDlgTitle').textContent = card.querySelector('.pk-title').textContent;
+    const dp = card.querySelector('.pk-dp');
+    $('pkDlgPrice').innerHTML = '<strong>' + card.querySelector('.pk-price-num').textContent + '</strong> per orang' +
+                                (dp ? ', ' + dp.textContent : '');
+    $('pkDlgBody').innerHTML = '';
+    const facts = card.querySelector('.pk-facts').cloneNode(true);
+    facts.style.borderTop = 'none'; facts.style.paddingTop = '0'; facts.style.marginBottom = '1rem';
+    $('pkDlgBody').append(facts, ...[...card.querySelector('.pk-more').children].map(n => n.cloneNode(true)));
+    dlg.showModal();
+    $('pkDlgBody').scrollTop = 0;
+  });
+  $('pkDlgClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  $('pkDlgDaftar').addEventListener('click', e => {
+    e.preventDefault();
+    if (current && typeof daftarPaket === 'function') daftarPaket(current.querySelector('.daftar-btn'));
+  });
+  $('pkDlgPoster').addEventListener('click', () => {
+    if (!current) return;
+    dlg.close();
+    current.querySelector('.pk-thumb').click();
+  });
+})();
 </script>
 </body>
 </html>
