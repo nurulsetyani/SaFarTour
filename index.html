@@ -28,9 +28,8 @@
   <link rel="alternate" hreflang="x-default" href="https://salamahfarhahtt.com/">
 
   <!-- Favicons -->
-  <link rel="icon" href="assets/logo11.png" type="image/png">
-  <link rel="shortcut icon" href="assets/logo11.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/logo11.png">
+  <link rel="icon" href="assets/icon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
 
   <!-- ═══════════════════ OPEN GRAPH (WhatsApp / Facebook / LinkedIn) ═══════════════════ -->
   <meta property="og:type" content="website">
@@ -39,9 +38,9 @@
   <meta property="og:title" content="Salamah Farhah Tour &amp; Travel | Paket Umroh Resmi &amp; Visa Umroh">
   <meta property="og:description" content="Penyelenggara umroh resmi Kemenag (PPIU 27062200296520002). Paket umroh Ramadhan 2026, reguler, promo &amp; private. Pembimbing bersertifikat, hotel premium dekat Masjidil Haram &amp; Nabawi.">
   <meta property="og:url" content="https://salamahfarhahtt.com/">
-  <meta property="og:image" content="https://salamahfarhahtt.com/assets/logo11.png">
-  <meta property="og:image:secure_url" content="https://salamahfarhahtt.com/assets/logo11.png">
-  <meta property="og:image:type" content="image/png">
+  <meta property="og:image" content="https://salamahfarhahtt.com/assets/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://salamahfarhahtt.com/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logo Salamah Farhah Tour Travel — Paket Umroh Resmi Kemenag">
@@ -50,7 +49,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Salamah Farhah Tour &amp; Travel | Paket Umroh Resmi &amp; Visa Umroh">
   <meta name="twitter:description" content="Paket umroh Ramadhan 2026, reguler, promo &amp; private dari Pangkalpinang, Jakarta &amp; Yogyakarta. Resmi Kemenag, pembimbing bersertifikat, hotel premium dekat Masjidil Haram.">
-  <meta name="twitter:image" content="https://salamahfarhahtt.com/assets/logo11.png">
+  <meta name="twitter:image" content="https://salamahfarhahtt.com/assets/og-image.jpg">
   <meta name="twitter:image:alt" content="Logo Salamah Farhah Tour Travel">
 
   <!-- ═══════════════════ GOOGLE SEARCH CONSOLE VERIFICATION (TODO: isi token) ═══════════════════ -->
@@ -61,10 +60,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
   <link rel="dns-prefetch" href="https://www.google-analytics.com">
-  <link rel="preload" as="image" href="assets/logo11.png" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/video/hero-poster.webp" fetchpriority="high">
 
-  <!-- Tailwind (CDN) -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind (statis, dibangun dengan: npm run build:css) -->
+  <link rel="stylesheet" href="assets/css/tailwind.css">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- ═══════════════════ STRUCTURED DATA · TravelAgency + LocalBusiness ═══════════════════ -->
@@ -86,7 +85,7 @@
       ],
       "url": "https://salamahfarhahtt.com/",
       "logo": "https://salamahfarhahtt.com/assets/logo11.png",
-      "image": "https://salamahfarhahtt.com/assets/logo11.png",
+      "image": "https://salamahfarhahtt.com/assets/og-image.jpg",
       "description": "Penyelenggara perjalanan ibadah umroh dan haji resmi Kemenag RI (PPIU 27062200296520002). Melayani paket umroh murah 2026 dari Pangkalpinang, Jakarta, dan Yogyakarta — umroh Ramadhan, reguler, promo, dan private.",
       "telephone": "+62-852-6844-3442",
       "email": "salamahfarhahtt@gmail.com",
@@ -1631,7 +1630,7 @@
 <nav id="navbar">
   <div class="nav-inner">
     <a href="#beranda" class="nav-brand">
-      <img src="assets/logo11.png" alt="Salamah Farhah Tour Travel — Paket Umroh Resmi Kemenag" fetchpriority="high" decoding="async" width="84" height="84">
+      <img src="assets/logo.webp" alt="Salamah Farhah Tour Travel — Paket Umroh Resmi Kemenag" fetchpriority="high" decoding="async" width="84" height="84">
       <div class="nav-brand-text">
         <div class="nav-brand-name">Salamah Farhah</div>
         <div class="nav-brand-sub">Tour &amp; Travel</div>
@@ -1675,8 +1674,9 @@
 
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <section class="hero" id="beranda">
-  <video autoplay muted loop playsinline preload="auto">
-    <source src="videosafar.mp4" type="video/mp4">
+  <video autoplay muted loop playsinline preload="metadata" poster="assets/video/hero-poster.webp">
+    <source src="assets/video/hero-480.mp4" type="video/mp4" media="(max-width: 768px)">
+    <source src="assets/video/hero-720.mp4" type="video/mp4">
   </video>
   <div class="hero-veil"></div>
   <div class="hero-fadeout"></div>
@@ -1737,7 +1737,7 @@
           </div>
           <div class="trust-divider"></div>
           <div class="trust-item">
-            <img src="assets/asphirasi.png" alt="Logo ASPHIRASI — asosiasi penyelenggara haji dan umroh Indonesia" loading="lazy" decoding="async" width="120" height="60">
+            <img src="assets/asphirasi.webp" alt="Logo ASPHIRASI — asosiasi penyelenggara haji dan umroh Indonesia" loading="lazy" decoding="async" width="120" height="60">
             <div class="label">Member Aktif</div>
           </div>
         </div>
@@ -1745,8 +1745,8 @@
 
       <div class="reveal-r" style="position:relative;">
         <div style="border-radius:24px; overflow:hidden; position:relative; box-shadow:0 30px 80px -30px rgba(140,26,26,0.28), 0 6px 20px rgba(20,16,11,0.08);">
-          <video autoplay muted loop playsinline preload="metadata" aria-label="Video Masjidil Haram — paket umroh Salamah Farhah Tour Travel" style="width:100%; display:block; object-fit:cover; min-height:420px; max-height:560px;">
-            <source src="assets/mecca.mp4" type="video/mp4">
+          <video class="lazy-video" muted loop playsinline preload="none" poster="assets/video/mecca-poster.webp" aria-label="Video Masjidil Haram — paket umroh Salamah Farhah Tour Travel" style="width:100%; display:block; object-fit:cover; min-height:420px; max-height:560px;">
+            <source data-src="assets/video/mecca-720.mp4" type="video/mp4">
           </video>
           <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(20,16,11,0.05) 0%, rgba(20,16,11,0.35) 100%); pointer-events:none;"></div>
         </div>
@@ -1828,7 +1828,7 @@
     <div class="pk-grid" id="pkGrid">
       <article class="pk-card reveal d1" data-kota="pgk" data-jenis="reguler" id="paket-reguler-jan27-pgk">
         <div class="paket-thumb pk-thumb" data-img="assets/Paket/reguler-12jan2027-pgk.jpg" data-title="Umroh Reguler 12 Januari 2027 (dari Pangkalpinang)" aria-label="Perbesar poster Umroh Reguler">
-          <img src="assets/Paket/reguler-12jan2027-pgk.jpg" alt="Poster Umroh Reguler 12 hari, 12 Januari 2027, berangkat dari Pangkalpinang, Garuda Indonesia, Rp 35,1 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <img src="assets/Paket/reguler-12jan2027-pgk.webp" alt="Poster Umroh Reguler 12 hari, 12 Januari 2027, berangkat dari Pangkalpinang, Garuda Indonesia, Rp 35,1 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
           <span class="pk-days">12 hari</span>
         </div>
         <div class="pk-body">
@@ -1863,7 +1863,7 @@
       </article>
       <article class="pk-card reveal d2" data-kota="pgk" data-jenis="ramadhan" id="paket-awal-ramadhan-pgk">
         <div class="paket-thumb pk-thumb" data-img="assets/Paket/awal-ramadhan-13feb2027-pgk.jpg" data-title="Umroh Awal Ramadhan 13 Februari 2027 (dari Pangkalpinang)" aria-label="Perbesar poster Umroh Awal Ramadhan">
-          <img src="assets/Paket/awal-ramadhan-13feb2027-pgk.jpg" alt="Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Pangkalpinang, Garuda Indonesia &amp; Saudia, Rp 39,9 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <img src="assets/Paket/awal-ramadhan-13feb2027-pgk.webp" alt="Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Pangkalpinang, Garuda Indonesia &amp; Saudia, Rp 39,9 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
           <span class="pk-days">12 hari</span>
         </div>
         <div class="pk-body">
@@ -1898,7 +1898,7 @@
       </article>
       <article class="pk-card reveal d3" data-kota="jkt" data-jenis="ramadhan" id="paket-awal-ramadhan-jkt">
         <div class="paket-thumb pk-thumb" data-img="assets/Paket/awal-ramadhan-13feb2027-jkt.jpg" data-title="Umroh Awal Ramadhan 13 Februari 2027 (dari Jakarta)" aria-label="Perbesar poster Umroh Awal Ramadhan">
-          <img src="assets/Paket/awal-ramadhan-13feb2027-jkt.jpg" alt="Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Jakarta, Garuda Indonesia &amp; Saudia, Rp 36,5 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <img src="assets/Paket/awal-ramadhan-13feb2027-jkt.webp" alt="Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Jakarta, Garuda Indonesia &amp; Saudia, Rp 36,5 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
           <span class="pk-days">12 hari</span>
         </div>
         <div class="pk-body">
@@ -1933,7 +1933,7 @@
       </article>
       <article class="pk-card reveal d4" data-kota="jkt" data-jenis="ramadhan" id="paket-itikaf-ramadhan-jkt">
         <div class="paket-thumb pk-thumb" data-img="assets/Paket/itikaf-ramadhan-2027-jkt.jpg" data-title="Umroh I&#x27;tikaf Ramadhan Ramadhan 2027 (dari Jakarta)" aria-label="Perbesar poster Umroh I&#x27;tikaf Ramadhan">
-          <img src="assets/Paket/itikaf-ramadhan-2027-jkt.jpg" alt="Poster Umroh I&#x27;tikaf Ramadhan 16 hari, Ramadhan 2027, berangkat dari Jakarta, Saudia Airlines, Rp 43,9 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
+          <img src="assets/Paket/itikaf-ramadhan-2027-jkt.webp" alt="Poster Umroh I&#x27;tikaf Ramadhan 16 hari, Ramadhan 2027, berangkat dari Jakarta, Saudia Airlines, Rp 43,9 juta per orang" loading="lazy" decoding="async" width="1080" height="1350">
           <span class="pk-days">16 hari</span>
         </div>
         <div class="pk-body">
@@ -1973,7 +1973,7 @@
       <div class="pk-other-grid">
         <div class="pk-mini">
           <div class="paket-thumb pk-mini-thumb" data-img="assets/Paket/umpriv.png" data-title="Umrah Private" aria-label="Perbesar poster Umrah Private">
-            <img src="assets/Paket/umpriv.png" alt="Paket Umroh Private, jadwal fleksibel untuk keluarga dan kelompok terbatas" loading="lazy" decoding="async">
+            <img src="assets/Paket/umpriv.webp" alt="Paket Umroh Private, jadwal fleksibel untuk keluarga dan kelompok terbatas" loading="lazy" decoding="async">
           </div>
           <div>
             <div class="pk-mini-title">Umrah Private</div>
@@ -1983,7 +1983,7 @@
         </div>
         <div class="pk-mini">
           <div class="paket-thumb pk-mini-thumb" data-img="assets/Paket/visa.png" data-title="Visa Umroh" aria-label="Perbesar poster Visa Umroh">
-            <img src="assets/Paket/visa.png" alt="Layanan Visa Umroh season 1448 H" loading="lazy" decoding="async">
+            <img src="assets/Paket/visa.webp" alt="Layanan Visa Umroh season 1448 H" loading="lazy" decoding="async">
           </div>
           <div>
             <div class="pk-mini-title">Visa Umroh</div>
@@ -2063,12 +2063,12 @@
     </div>
 
     <div class="why-imgs">
-      <div class="why-img reveal" data-img="assets/Galery/why/why1.png" data-title="Mitra Saudi Terpercaya">
-        <img src="assets/Galery/why/why1.png" alt="Sertifikat mitra Saudi terpercaya — Salamah Farhah Tour Travel partner resmi penyelenggara umroh" loading="lazy" decoding="async">
+      <div class="why-img reveal" data-img="assets/Galery/why/why1.webp" data-title="Mitra Saudi Terpercaya">
+        <img src="assets/Galery/why/why1.webp" alt="Sertifikat mitra Saudi terpercaya — Salamah Farhah Tour Travel partner resmi penyelenggara umroh" loading="lazy" decoding="async">
         <div class="why-img-zoom"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="8"/><path d="M8 11h6M11 8v6"/></svg></div>
       </div>
-      <div class="why-img reveal d1" data-img="assets/Galery/why/why2.jpeg" data-title="Penghargaan & Apresiasi">
-        <img src="assets/Galery/why/why2.jpeg" alt="Penghargaan dan apresiasi dari Saudi untuk layanan visa umroh Salamah Farhah" loading="lazy" decoding="async">
+      <div class="why-img reveal d1" data-img="assets/Galery/why/why2.webp" data-title="Penghargaan & Apresiasi">
+        <img src="assets/Galery/why/why2.webp" alt="Penghargaan dan apresiasi dari Saudi untuk layanan visa umroh Salamah Farhah" loading="lazy" decoding="async">
         <div class="why-img-zoom"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="8"/><path d="M8 11h6M11 8v6"/></svg></div>
       </div>
     </div>
@@ -2094,12 +2094,12 @@
 
   <div class="testi-stage">
     <div class="testi-track" id="testiTrack" role="list" aria-label="Testimoni jamaah — geser untuk melihat lainnya">
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi1.png" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 1" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi2.png" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 2" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi3.png" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 3" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi4.png" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 4" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi5.png" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 5" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi6.png" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 6" draggable="false" loading="lazy" decoding="async"></div>
+      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi1.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 1" draggable="false" loading="lazy" decoding="async"></div>
+      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi2.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 2" draggable="false" loading="lazy" decoding="async"></div>
+      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi3.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 3" draggable="false" loading="lazy" decoding="async"></div>
+      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi4.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 4" draggable="false" loading="lazy" decoding="async"></div>
+      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi5.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 5" draggable="false" loading="lazy" decoding="async"></div>
+      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi6.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 6" draggable="false" loading="lazy" decoding="async"></div>
     </div>
     <div class="testi-nav">
       <button type="button" id="testiPrev" aria-label="Sebelumnya">
@@ -2128,32 +2128,32 @@
     </div>
 
     <div class="gal-grid">
-      <div class="gal-item gal-s-1 reveal" data-img="assets/Galery/Masjidil%20Haram%20-%20Mekkah.png" data-title="Masjidil Haram - Mekkah">
-        <img src="assets/Galery/Masjidil%20Haram%20-%20Mekkah.png" alt="Masjidil Haram Mekkah — destinasi utama ibadah umroh bersama Salamah Farhah Tour" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-1 reveal" data-img="assets/Galery/Masjidil%20Haram%20-%20Mekkah.webp" data-title="Masjidil Haram - Mekkah">
+        <img src="assets/Galery/Masjidil%20Haram%20-%20Mekkah.webp" alt="Masjidil Haram Mekkah — destinasi utama ibadah umroh bersama Salamah Farhah Tour" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">Masjidil Haram - Mekkah</div></div>
       </div>
-      <div class="gal-item gal-s-2 reveal d1" data-img="assets/Galery/Sai%20-%20Mekkah.png" data-title="Sai - Mekkah">
-        <img src="assets/Galery/Sai%20-%20Mekkah.png" alt="Pelaksanaan Sai antara Bukit Shafa dan Marwah, Mekkah — paket umroh Salamah Farhah" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-2 reveal d1" data-img="assets/Galery/Sai%20-%20Mekkah.webp" data-title="Sai - Mekkah">
+        <img src="assets/Galery/Sai%20-%20Mekkah.webp" alt="Pelaksanaan Sai antara Bukit Shafa dan Marwah, Mekkah — paket umroh Salamah Farhah" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">Sai - Mekkah</div></div>
       </div>
-      <div class="gal-item gal-s-3 reveal d2" data-img="assets/Galery/Jabal%20Rahmah%20-%20Mekkah.png" data-title="Jabal Rahmah - Mekkah">
-        <img src="assets/Galery/Jabal%20Rahmah%20-%20Mekkah.png" alt="Jabal Rahmah Mekkah — ziarah city tour paket umroh Salamah Farhah" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-3 reveal d2" data-img="assets/Galery/Jabal%20Rahmah%20-%20Mekkah.webp" data-title="Jabal Rahmah - Mekkah">
+        <img src="assets/Galery/Jabal%20Rahmah%20-%20Mekkah.webp" alt="Jabal Rahmah Mekkah — ziarah city tour paket umroh Salamah Farhah" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">Jabal Rahmah - Mekkah</div></div>
       </div>
-      <div class="gal-item gal-s-4 reveal" data-img="assets/Galery/I%27tikaf%20Ramadhan%20-%20Madinah.png" data-title="I'tikaf Ramadhan - Madinah">
-        <img src="assets/Galery/I%27tikaf%20Ramadhan%20-%20Madinah.png" alt="I'tikaf Ramadhan di Masjid Nabawi Madinah — paket umroh Ramadhan 2026 Salamah Farhah" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-4 reveal" data-img="assets/Galery/I%27tikaf%20Ramadhan%20-%20Madinah.webp" data-title="I'tikaf Ramadhan - Madinah">
+        <img src="assets/Galery/I%27tikaf%20Ramadhan%20-%20Madinah.webp" alt="I'tikaf Ramadhan di Masjid Nabawi Madinah — paket umroh Ramadhan 2026 Salamah Farhah" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">I'tikaf Ramadhan - Madinah</div></div>
       </div>
-      <div class="gal-item gal-s-5 reveal d1" data-img="assets/Galery/Kereta%20Gantung%20-%20Thaif.png" data-title="Kereta Gantung - Thaif">
-        <img src="assets/Galery/Kereta%20Gantung%20-%20Thaif.png" alt="Kereta gantung Al-Hada Thaif — wisata religi paket umroh plus Salamah Farhah" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-5 reveal d1" data-img="assets/Galery/Kereta%20Gantung%20-%20Thaif.webp" data-title="Kereta Gantung - Thaif">
+        <img src="assets/Galery/Kereta%20Gantung%20-%20Thaif.webp" alt="Kereta gantung Al-Hada Thaif — wisata religi paket umroh plus Salamah Farhah" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">Kereta Gantung - Thaif</div></div>
       </div>
-      <div class="gal-item gal-s-6 reveal d2" data-img="assets/Galery/Red%20Sea%20-%20Yanbu%20City.png" data-title="Red Sea - Yanbu City">
-        <img src="assets/Galery/Red%20Sea%20-%20Yanbu%20City.png" alt="Pantai Laut Merah di Yanbu City — tour Badar &amp; Yanbu paket umroh reguler Salamah Farhah" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-6 reveal d2" data-img="assets/Galery/Red%20Sea%20-%20Yanbu%20City.webp" data-title="Red Sea - Yanbu City">
+        <img src="assets/Galery/Red%20Sea%20-%20Yanbu%20City.webp" alt="Pantai Laut Merah di Yanbu City — tour Badar &amp; Yanbu paket umroh reguler Salamah Farhah" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">Red Sea - Yanbu City</div></div>
       </div>
-      <div class="gal-item gal-s-7 reveal" data-img="assets/Galery/Jabal%20Malaikat%20-%20Badar%20City.png" data-title="Jabal Malaikat - Badar City">
-        <img src="assets/Galery/Jabal%20Malaikat%20-%20Badar%20City.png" alt="Jabal Malaikat Badar City — ziarah perang Badar paket umroh Salamah Farhah Tour" loading="lazy" decoding="async">
+      <div class="gal-item gal-s-7 reveal" data-img="assets/Galery/Jabal%20Malaikat%20-%20Badar%20City.webp" data-title="Jabal Malaikat - Badar City">
+        <img src="assets/Galery/Jabal%20Malaikat%20-%20Badar%20City.webp" alt="Jabal Malaikat Badar City — ziarah perang Badar paket umroh Salamah Farhah Tour" loading="lazy" decoding="async">
         <div class="gal-caption"><div class="gal-title">Jabal Malaikat - Badar City</div></div>
       </div>
     </div>
@@ -2200,9 +2200,9 @@
 
       <div class="reveal-r" style="position:relative;">
         <div class="oleh-grid">
-          <div class="oleh-tile" data-img="assets/Oleh-Oleh/oleh3.png" data-title="Oleh-oleh Tanah Suci"><img src="assets/Oleh-Oleh/oleh3.png" alt="Oleh-oleh khas Tanah Suci — kurma, air zamzam, dan suvenir umroh Mekkah Madinah" loading="lazy" decoding="async"></div>
-          <div class="oleh-tile" data-img="assets/Oleh-Oleh/oleh4.png" data-title="Oleh-oleh Tanah Suci"><img src="assets/Oleh-Oleh/oleh4.png" alt="Paket oleh-oleh umroh autentik dari Mekkah dan Madinah Salamah Farhah" loading="lazy" decoding="async"></div>
-          <div class="oleh-tile oleh-tile-wide" data-img="assets/Oleh-Oleh/oleh5.png" data-title="Oleh-oleh Tanah Suci"><img src="assets/Oleh-Oleh/oleh5.png" alt="Pilihan suvenir umroh — sajadah, tasbih, minyak wangi, dan lainnya" loading="lazy" decoding="async"></div>
+          <div class="oleh-tile" data-img="assets/Oleh-Oleh/oleh3.webp" data-title="Oleh-oleh Tanah Suci"><img src="assets/Oleh-Oleh/oleh3.webp" alt="Oleh-oleh khas Tanah Suci — kurma, air zamzam, dan suvenir umroh Mekkah Madinah" loading="lazy" decoding="async"></div>
+          <div class="oleh-tile" data-img="assets/Oleh-Oleh/oleh4.webp" data-title="Oleh-oleh Tanah Suci"><img src="assets/Oleh-Oleh/oleh4.webp" alt="Paket oleh-oleh umroh autentik dari Mekkah dan Madinah Salamah Farhah" loading="lazy" decoding="async"></div>
+          <div class="oleh-tile oleh-tile-wide" data-img="assets/Oleh-Oleh/oleh5.webp" data-title="Oleh-oleh Tanah Suci"><img src="assets/Oleh-Oleh/oleh5.webp" alt="Pilihan suvenir umroh — sajadah, tasbih, minyak wangi, dan lainnya" loading="lazy" decoding="async"></div>
         </div>
         <div style="position:absolute; inset:-30px; z-index:-1; background:radial-gradient(ellipse at 70% 70%, rgba(245,200,90,0.3), transparent 65%); filter:blur(40px);"></div>
       </div>
@@ -2334,7 +2334,7 @@
     <div class="footer-grid" style="display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3rem;">
 
       <div>
-        <img src="assets/logo11.png" alt="Logo Salamah Farhah Tour Travel — Travel Umroh Resmi Kemenag PPIU 27062200296520002" style="height:96px; margin:-0.4rem 0 1rem -0.4rem; object-fit:contain;" loading="lazy" decoding="async">
+        <img src="assets/logo.webp" alt="Logo Salamah Farhah Tour Travel — Travel Umroh Resmi Kemenag PPIU 27062200296520002" style="height:96px; margin:-0.4rem 0 1rem -0.4rem; object-fit:contain;" loading="lazy" decoding="async">
         <div style="font-family:'Fraunces', serif; color:#fff; font-size:1.15rem; font-weight:500; letter-spacing:-0.01em;">Salamah Farhah</div>
         <div style="font-size:0.62rem; color:rgba(251,248,241,0.4); letter-spacing:0.2em; text-transform:uppercase; margin-top:2px; margin-bottom:0.8rem;">Tour &amp; Travel</div>
         <p style="font-size:0.84rem; line-height:1.75; color:rgba(251,248,241,0.42); max-width:310px; margin-bottom:1.4rem;">
@@ -2753,6 +2753,18 @@ function sendToWA(e) {
     dlg.close();
     current.querySelector('.pk-thumb').click();
   });
+})();
+
+// Video di bawah lipatan baru dimuat saat hampir terlihat (hemat kuota HP)
+(() => {
+  const vids = document.querySelectorAll('video.lazy-video');
+  const load = v => {
+    v.querySelectorAll('source[data-src]').forEach(s => { s.src = s.dataset.src; s.removeAttribute('data-src'); });
+    v.load(); const p = v.play(); if (p && p.catch) p.catch(() => {});
+  };
+  if (!('IntersectionObserver' in window)) { vids.forEach(load); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } }), { rootMargin: '300px 0px' });
+  vids.forEach(v => io.observe(v));
 })();
 </script>
 </body>
