@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build:globe": "esbuild tools/globe/globe-src.js --bundle --minify --format=esm --target=es2019 --legal-comments=eof --outfile=assets/js/globe.js",
-    "gen:globe-dots": "cd tools/globe && node gen-dots.mjs"
+    "gen:globe-dots": "cd tools/globe && node gen-dots.mjs",
+    "build:css": "tailwindcss -c tools/css/tailwind.config.cjs -i tools/css/input.css -o assets/css/tailwind.css --minify"
   },
   "keywords": [],
   "author": "",
@@ -17,6 +18,7 @@
     "esbuild": "^0.28.2",
     "world-atlas": "^2.0.2",
     "topojson-client": "^3.1.0",
-    "d3-geo": "^3.1.2"
+    "d3-geo": "^3.1.2",
+    "tailwindcss": "^3.4.10"
   }
 }
