@@ -1652,6 +1652,54 @@
       .nav-brand-sub { font-size: 0.56rem !important; letter-spacing: 0.14em !important; }
     }
     @media (prefers-reduced-motion: reduce) { .hero-next { opacity: 1 !important; transform: none !important; animation: none !important; } }
+    /* ── Testimoni sebagai teks ── */
+    .testi-track { align-items: stretch; user-select: text; -webkit-user-select: text; }
+    .testi-card {
+      width: 340px; height: auto; margin: 0;
+      display: flex; flex-direction: column; gap: 1rem;
+      padding: 1.6rem 1.5rem 1.25rem;
+      background: #FBF8F1; color: var(--ink);
+      border-radius: 20px;
+    }
+    .testi-card::after { border-color: rgba(200,134,10,0.22); border-radius: 20px; }
+    .tc-mark { color: var(--gold); opacity: 0.8; }
+    .tc-quote { margin: 0; font-size: 0.98rem; line-height: 1.7; color: var(--ink); flex: 1; }
+    .tc-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem; padding-top: 1rem; border-top: 1px solid var(--line, #E8E0D6); }
+    .tc-who { display: flex; flex-direction: column; gap: 0.1rem; }
+    .tc-name { font-family: 'Fraunces', serif; font-size: 1.05rem; font-weight: 500; color: var(--maroon); }
+    .tc-grp { font-size: 0.76rem; color: var(--muted); }
+    .tc-proof {
+      flex-shrink: 0; cursor: zoom-in; font: inherit; font-size: 0.76rem; font-weight: 600;
+      color: var(--maroon); background: transparent; border: 1px solid rgba(110,31,46,0.25);
+      border-radius: 999px; padding: 0.45rem 0.8rem;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+    .tc-proof:hover { background: rgba(110,31,46,0.06); border-color: var(--maroon); }
+    .tc-proof:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .tc-proof:active { transform: scale(0.97); }
+    .testi-track:focus-visible { outline: 2px solid var(--gold-glow); outline-offset: 4px; border-radius: 12px; }
+    @media (max-width: 640px) { .testi-card { width: 82vw; max-width: 320px; height: auto !important; padding: 1.35rem 1.2rem 1.1rem; } .tc-quote { font-size: 0.93rem; } }
+
+    /* ── Oleh-oleh: daftar harga tampil utuh ── */
+    .oleh-grid { grid-template-rows: auto auto; }
+    .oleh-tile.oleh-tile-wide { grid-column: 2; grid-row: 1 / span 2; aspect-ratio: auto; background: #F3E5CE; }
+    .oleh-grid .oleh-tile:nth-child(1) { grid-column: 1; grid-row: 1; }
+    .oleh-grid .oleh-tile:nth-child(2) { grid-column: 1; grid-row: 2; }
+    .oleh-tile.oleh-tile-wide img { object-fit: contain; }
+    @media (max-width: 560px) {
+      .oleh-grid .oleh-tile:nth-child(1), .oleh-grid .oleh-tile:nth-child(2), .oleh-tile.oleh-tile-wide { grid-column: 1; grid-row: auto; }
+      .oleh-tile.oleh-tile-wide { aspect-ratio: 2 / 3; }
+    }
+
+    /* ── Galeri: keterangan sebagai label sendiri, tidak menimpa teks poster ── */
+    .gal-item::after { background: none; }
+    .gal-caption { left: 0.75rem; right: auto; bottom: 0.75rem; padding: 0.4rem 0.85rem; border-radius: 999px;
+      background: rgba(20,16,11,0.78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transform: none; }
+    .gal-item:hover .gal-caption { transform: none; }
+    .gal-title { font-family: inherit; font-size: 0.8rem; font-weight: 600; letter-spacing: 0; }
+
+    /* ── Form gelap: teks contoh lebih terbaca ── */
+    #kontak .form-field::placeholder { color: rgba(251,248,241,0.5); }
   </style>
 </head>
 <body>
@@ -2115,19 +2163,61 @@
         Kata jamaah<br>yang sudah berangkat
       </h2>
       <p class="reveal" style="margin-top:1rem; color:rgba(251,248,241,0.55); line-height:1.75; font-size:0.95rem;">
-        Cerita dan kesan tulus dari jamaah yang telah merasakan perjalanan ibadah bersama Salamah Farhah.
+        Diketik ulang dari pesan WhatsApp jamaah Umrah Ramadhan 1446H, sesuai aslinya. Ketuk “Lihat chat asli” untuk melihat tangkapan layarnya.
       </p>
     </div>
   </div>
 
   <div class="testi-stage">
     <div class="testi-track" id="testiTrack" role="list" aria-label="Testimoni jamaah — geser untuk melihat lainnya">
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi1.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 1" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi2.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 2" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi3.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 3" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi4.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 4" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi5.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 5" draggable="false" loading="lazy" decoding="async"></div>
-      <div class="testi-slide" role="listitem"><img src="assets/Testimoni/testi6.webp" alt="Testimoni jamaah umroh Salamah Farhah Tour Travel — pengalaman ibadah berkesan 6" draggable="false" loading="lazy" decoding="async"></div>
+      <figure class="testi-slide testi-card" role="listitem">
+        <svg class="tc-mark" width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3C8.3 4.2 6.3 6.6 6.1 10.3H12V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1.3 3c-4 1.2-6 3.6-6.2 7.3H28V22H16Z"/></svg>
+        <blockquote class="tc-quote">Alhamdulilah kemarin umroh sungguh sangat mengesankan, sya terbantu sekali disana, para pembimbingnya baik², wkt sya sakit lgsg tanggap diberi obat, alhamdulilah dpt saudara² baru disana jg.</blockquote>
+        <figcaption class="tc-foot">
+          <span class="tc-who"><span class="tc-name">Supriyatin</span><span class="tc-grp">Jamaah 30D · Umrah Ramadhan 1446H</span></span>
+          <button type="button" class="tc-proof" data-img="assets/Testimoni/testi5.webp" data-title="Testimoni Supriyatin — Jamaah 30D, Umrah Ramadhan 1446H">Lihat chat asli</button>
+        </figcaption>
+      </figure>
+      <figure class="testi-slide testi-card" role="listitem">
+        <svg class="tc-mark" width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3C8.3 4.2 6.3 6.6 6.1 10.3H12V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1.3 3c-4 1.2-6 3.6-6.2 7.3H28V22H16Z"/></svg>
+        <blockquote class="tc-quote">Alhamdulillah, terimakasih ya, pengalaman berkesan bisa menjalani umroh custom 13 hari, bahkan mama saya sudah 2 tahun berturut ikut umroh full ramadhan dengan salamah tour &amp; travel. Saking nyamannya, sampai sedih mau berpisah, hehe…</blockquote>
+        <figcaption class="tc-foot">
+          <span class="tc-who"><span class="tc-name">Mariah</span><span class="tc-grp">Jamaah 12D · Umrah Ramadhan 1446H</span></span>
+          <button type="button" class="tc-proof" data-img="assets/Testimoni/testi6.webp" data-title="Testimoni Mariah — Jamaah 12D, Umrah Ramadhan 1446H">Lihat chat asli</button>
+        </figcaption>
+      </figure>
+      <figure class="testi-slide testi-card" role="listitem">
+        <svg class="tc-mark" width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3C8.3 4.2 6.3 6.6 6.1 10.3H12V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1.3 3c-4 1.2-6 3.6-6.2 7.3H28V22H16Z"/></svg>
+        <blockquote class="tc-quote">Terimah kasih bu marti dan bpk muhamad yg sdh baek memberikan pelaysnan nya juga sapri dan driver. Semua kruu pelsysnan nya baik. Allah yg akan membalas, semoga safar lebih maju lagi dan succes.</blockquote>
+        <figcaption class="tc-foot">
+          <span class="tc-who"><span class="tc-name">Asnah Nutnawawi</span><span class="tc-grp">Jamaah 45D · Umrah Ramadhan 1446H</span></span>
+          <button type="button" class="tc-proof" data-img="assets/Testimoni/testi3.webp" data-title="Testimoni Asnah Nutnawawi — Jamaah 45D, Umrah Ramadhan 1446H">Lihat chat asli</button>
+        </figcaption>
+      </figure>
+      <figure class="testi-slide testi-card" role="listitem">
+        <svg class="tc-mark" width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3C8.3 4.2 6.3 6.6 6.1 10.3H12V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1.3 3c-4 1.2-6 3.6-6.2 7.3H28V22H16Z"/></svg>
+        <blockquote class="tc-quote">Tetesan haru mengalir selama penerbangan pulang… Jazaakumullahu khoyron Ibu Marti, Bapak Muhammad, Embak Umma serta staff keluarga yg begitu full attensi. Kalian akan kami kenang serta selalu dalam dekapan doa2 kami.</blockquote>
+        <figcaption class="tc-foot">
+          <span class="tc-who"><span class="tc-name">Maritha Hasan</span><span class="tc-grp">Jamaah 30D · Umrah Ramadhan 1446H</span></span>
+          <button type="button" class="tc-proof" data-img="assets/Testimoni/testi1.webp" data-title="Testimoni Maritha Hasan — Jamaah 30D, Umrah Ramadhan 1446H">Lihat chat asli</button>
+        </figcaption>
+      </figure>
+      <figure class="testi-slide testi-card" role="listitem">
+        <svg class="tc-mark" width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3C8.3 4.2 6.3 6.6 6.1 10.3H12V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1.3 3c-4 1.2-6 3.6-6.2 7.3H28V22H16Z"/></svg>
+        <blockquote class="tc-quote">Alhamdulillah pengalaman yg luar biasa bs umroh 1 bulan bersama safar tour. Staff yg baik hati dan sangat membantu setiap langkah dan kebutuhan jamaah… Baggage handling juga sangat luar biasa, kita tdk perlu repot bawa² koper selama perjalanan.</blockquote>
+        <figcaption class="tc-foot">
+          <span class="tc-who"><span class="tc-name">Jamaah</span><span class="tc-grp">Jamaah Umrah Ramadhan 1446H</span></span>
+          <button type="button" class="tc-proof" data-img="assets/Testimoni/testi4.webp" data-title="Testimoni Jamaah Umrah Ramadhan 1446H, Umrah Ramadhan 1446H">Lihat chat asli</button>
+        </figcaption>
+      </figure>
+      <figure class="testi-slide testi-card" role="listitem">
+        <svg class="tc-mark" width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3C8.3 4.2 6.3 6.6 6.1 10.3H12V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1.3 3c-4 1.2-6 3.6-6.2 7.3H28V22H16Z"/></svg>
+        <blockquote class="tc-quote">…terkhusus untuk bu marti dan Mr.Muhammad, yg handle bagasi saya… Maasyaa Allah Mr.Muhammad yg urus koper kami, tanpa melewati antrian sm skl, sementara antrian sangat panjang.</blockquote>
+        <figcaption class="tc-foot">
+          <span class="tc-who"><span class="tc-name">Hari Setyawati</span><span class="tc-grp">Jamaah 20D · Umrah Ramadhan 1446H</span></span>
+          <button type="button" class="tc-proof" data-img="assets/Testimoni/testi2.webp" data-title="Testimoni Hari Setyawati — Jamaah 20D, Umrah Ramadhan 1446H">Lihat chat asli</button>
+        </figcaption>
+      </figure>
     </div>
     <div class="testi-nav">
       <button type="button" id="testiPrev" aria-label="Sebelumnya">
@@ -2517,7 +2607,7 @@ document.getElementById('copyrightYear').textContent = new Date().getFullYear();
     setTimeout(() => { lbImg.src = ''; lbCap.textContent = ''; }, 400);
   }
 
-  document.querySelectorAll('.gal-item, .paket-thumb, .oleh-tile, .why-img').forEach(item => {
+  document.querySelectorAll('.gal-item, .paket-thumb, .oleh-tile, .why-img, .tc-proof').forEach(item => {
     item.addEventListener('click', () => {
       const src = item.dataset.img;
       const title = item.dataset.title || '';
@@ -2620,6 +2710,8 @@ document.querySelectorAll('.daftar-btn').forEach(btn => {
   };
 
   track.addEventListener('pointerdown', (e) => {
+    moved = false;
+    if (e.target.closest('button, a')) return;
     isDown = true;
     moved  = false;
     startX = e.pageX;
