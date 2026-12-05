@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "TravelAgency",
+        "LocalBusiness"
+      ],
+      "@id": "https://salamahfarhahtt.com/#organization",
+      "name": "Salamah Farhah Tour Travel",
+      "alternateName": [
+        "SaFar Tour & Travel",
+        "Salamah Farhah",
+        "PT Salamah Farhah Tour Travel"
+      ],
+      "url": "https://salamahfarhahtt.com/",
+      "logo": "https://salamahfarhahtt.com/assets/logo11.png",
+      "image": "https://salamahfarhahtt.com/assets/og-image.jpg",
+      "description": "Penyelenggara perjalanan ibadah umroh dan haji resmi Kemenag RI (PPIU 27062200296520002). Melayani paket umroh murah 2026 dari Pangkalpinang, Jakarta, dan Yogyakarta — umroh Ramadhan, reguler, promo, dan private.",
+      "telephone": "+62-852-6844-3442",
+      "email": "salamahfarhahtt@gmail.com",
+      "priceRange": "Rp 24.500.000 - Rp 60.000.000",
+      "currenciesAccepted": "IDR",
+      "paymentAccepted": "Cash, Bank Transfer, BSI",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Rustam Effendi, Kel. Lontong Pancur, Kec. Pangkal Balam",
+        "addressLocality": "Pangkalpinang",
+        "addressRegion": "Kepulauan Bangka Belitung",
+        "postalCode": "33117",
+        "addressCountry": "ID"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -2.131979,
+        "longitude": 106.116562
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Pangkalpinang"
+        },
+        {
+          "@type": "City",
+          "name": "Jakarta"
+        },
+        {
+          "@type": "City",
+          "name": "Yogyakarta"
+        },
+        {
+          "@type": "Country",
+          "name": "Indonesia"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "sameAs": [
+        "https://www.instagram.com/salamahfarhahtt",
+        "https://www.tiktok.com/@salamahfarhahtt",
+        "https://www.facebook.com/salamahfarhahtt"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Izin PPIU Kemenag RI",
+          "credentialCategory": "Government License",
+          "identifier": "27062200296520002"
+        }
+      ],
+      "knowsAbout": [
+        "Paket Umroh",
+        "Umroh Ramadhan 2026",
+        "Umroh Reguler",
+        "Umroh Promo",
+        "Umroh Private",
+        "Umroh Plus Dubai",
+        "Haji",
+        "Visa Umroh",
+        "Bimbingan Manasik"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://salamahfarhahtt.com/#website",
+      "url": "https://salamahfarhahtt.com/",
+      "name": "Salamah Farhah Tour Travel — Paket Umroh Resmi Kemenag",
+      "inLanguage": "id-ID",
+      "publisher": {
+        "@id": "https://salamahfarhahtt.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Paket Umroh Reguler",
+      "provider": {
+        "@id": "https://salamahfarhahtt.com/#organization"
+      },
+      "areaServed": "Indonesia",
+      "description": "Umroh reguler 12 hari, berangkat 12 Januari 2027 dari Pangkalpinang dengan Garuda Indonesia. Hotel Sawaed Al Khayr Makkah dan Durrat Al Madinah, termasuk Tour Thaif + kereta gantung. Rp 35,1 juta per orang, DP Rp 5 juta."
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Paket Umroh Ramadhan 2027",
+      "provider": {
+        "@id": "https://salamahfarhahtt.com/#organization"
+      },
+      "areaServed": "Indonesia",
+      "description": "Umroh Awal Ramadhan 12 hari, 13 Februari 2027, dari Pangkalpinang (Rp 39,9 juta) atau Jakarta (Rp 36,5 juta). Umroh I'tikaf Ramadhan 2027 16 hari dari Jakarta, Lebaran di Makkah, Rp 43,9 juta."
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Paket Umroh Private",
+      "provider": {
+        "@id": "https://salamahfarhahtt.com/#organization"
+      },
+      "areaServed": "Indonesia",
+      "description": "Paket umroh private untuk keluarga atau kelompok terbatas dengan jadwal fleksibel dan pembimbing personal."
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Paket Umroh Plus Dubai",
+      "provider": {
+        "@id": "https://salamahfarhahtt.com/#organization"
+      },
+      "areaServed": "Indonesia",
+      "description": "Gabungan ibadah umroh dan wisata ke Dubai — Burj Khalifa, Desert Safari, dan landmark ikonik."
+    }
+  ]
+}

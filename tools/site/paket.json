@@ -1,0 +1,229 @@
+[
+ {
+  "id": "paket-reguler-jan27-pgk",
+  "kota": "pgk",
+  "jenis": "reguler",
+  "poster": "assets/Paket/reguler-12jan2027-pgk.jpg",
+  "thumb": "assets/Paket/reguler-12jan2027-pgk.webp",
+  "alt": "Poster Umroh Reguler 12 hari, 12 Januari 2027, berangkat dari Pangkalpinang, Garuda Indonesia, Rp 35,1 juta per orang",
+  "hari": "12 hari",
+  "tanggal": "12 Januari 2027",
+  "dari": "Pangkalpinang",
+  "judul": "Umroh Reguler",
+  "sorot": "Gratis Tour Thaif + kereta gantung",
+  "facts": [
+   {
+    "k": "Maskapai",
+    "v": "Garuda Indonesia"
+   },
+   {
+    "k": "Hotel Makkah",
+    "v": "Sawaed Al Khayr, 7 malam"
+   },
+   {
+    "k": "Hotel Madinah",
+    "v": "Durrat Al Madinah, 3 malam"
+   }
+  ],
+  "harga": "Rp 35,1 juta",
+  "dp": "DP Rp 5 juta",
+  "daftar": "Umroh Reguler 12 Januari 2027 (dari Pangkalpinang)",
+  "catatan": "Umroh wajib 1x + umroh sunnah/badal 2x. Makan fullboard di Makkah dan Madinah.",
+  "termasuk": [
+   "Visa umroh",
+   "Asuransi perjalanan + Siskopatuh",
+   "Tiket Pangkalpinang–Jeddah PP",
+   "Bagasi 2 pcs / 23 kg",
+   "Handling bandara",
+   "Muthowwif",
+   "Tour leader",
+   "Manasik",
+   "Air zamzam 5 liter",
+   "City tour Makkah + Museum Wahyu",
+   "City tour Madinah",
+   "Makan fullboard",
+   "Hotel Jakarta",
+   "Hotel Makkah & Madinah",
+   "Transportasi (bus/minibus/mobil)",
+   "Perlengkapan",
+   "Tour Thaif + kereta gantung"
+  ],
+  "tidak": [
+   "Keperluan pribadi",
+   "Kelebihan bagasi",
+   "Pembuatan paspor",
+   "Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)",
+   "Vaksin meningitis",
+   "Vaksin polio",
+   "Keperluan di luar paket"
+  ],
+  "slug": "umroh-reguler-januari-2027-pangkalpinang"
+ },
+ {
+  "id": "paket-awal-ramadhan-pgk",
+  "kota": "pgk",
+  "jenis": "ramadhan",
+  "poster": "assets/Paket/awal-ramadhan-13feb2027-pgk.jpg",
+  "thumb": "assets/Paket/awal-ramadhan-13feb2027-pgk.webp",
+  "alt": "Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Pangkalpinang, Garuda Indonesia & Saudia, Rp 39,9 juta per orang",
+  "hari": "12 hari",
+  "tanggal": "13 Februari 2027",
+  "dari": "Pangkalpinang",
+  "judul": "Umroh Awal Ramadhan",
+  "sorot": "",
+  "facts": [
+   {
+    "k": "Maskapai",
+    "v": "Garuda Indonesia & Saudia"
+   },
+   {
+    "k": "Hotel Makkah",
+    "v": "Jada Ajyad atau setaraf"
+   },
+   {
+    "k": "Hotel Madinah",
+    "v": "Hayyat International atau setaraf"
+   }
+  ],
+  "harga": "Rp 39,9 juta",
+  "dp": "DP Rp 5 juta",
+  "daftar": "Umroh Awal Ramadhan 13 Februari 2027 (dari Pangkalpinang)",
+  "catatan": "Makan fullboard. City tour Makkah dan Madinah.",
+  "termasuk": [
+   "Visa umroh",
+   "Asuransi perjalanan + Siskopatuh",
+   "Tiket Pangkalpinang–Jeddah PP",
+   "Bagasi Pangkalpinang–Jakarta–Jeddah PP",
+   "Handling bandara",
+   "Muthowwif",
+   "Tour leader",
+   "Manasik",
+   "Air zamzam 5 liter",
+   "City tour Makkah + Madinah",
+   "Makan fullboard",
+   "Transportasi (bus/minibus/mobil)",
+   "Perlengkapan"
+  ],
+  "tidak": [
+   "Keperluan pribadi",
+   "Kelebihan bagasi",
+   "Pembuatan paspor",
+   "Force majeure",
+   "Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)",
+   "Vaksin meningitis",
+   "Vaksin polio",
+   "Keperluan di luar paket"
+  ],
+  "slug": "umroh-awal-ramadhan-2027-pangkalpinang"
+ },
+ {
+  "id": "paket-awal-ramadhan-jkt",
+  "kota": "jkt",
+  "jenis": "ramadhan",
+  "poster": "assets/Paket/awal-ramadhan-13feb2027-jkt.jpg",
+  "thumb": "assets/Paket/awal-ramadhan-13feb2027-jkt.webp",
+  "alt": "Poster Umroh Awal Ramadhan 12 hari, 13 Februari 2027, berangkat dari Jakarta, Garuda Indonesia & Saudia, Rp 36,5 juta per orang",
+  "hari": "12 hari",
+  "tanggal": "13 Februari 2027",
+  "dari": "Jakarta",
+  "judul": "Umroh Awal Ramadhan",
+  "sorot": "",
+  "facts": [
+   {
+    "k": "Maskapai",
+    "v": "Garuda Indonesia & Saudia"
+   },
+   {
+    "k": "Hotel Makkah",
+    "v": "Jada Ajyad atau setaraf"
+   },
+   {
+    "k": "Hotel Madinah",
+    "v": "Hayyat International atau setaraf"
+   }
+  ],
+  "harga": "Rp 36,5 juta",
+  "dp": "DP Rp 5 juta",
+  "daftar": "Umroh Awal Ramadhan 13 Februari 2027 (dari Jakarta)",
+  "catatan": "Makan fullboard. City tour Makkah dan Madinah.",
+  "termasuk": [
+   "Visa umroh",
+   "Asuransi perjalanan + Siskopatuh",
+   "Tiket Jakarta–Jeddah PP",
+   "Bagasi Jakarta–Jeddah PP",
+   "Handling bandara",
+   "Muthowwif",
+   "Tour leader",
+   "Manasik",
+   "Air zamzam 5 liter",
+   "City tour Makkah + Madinah",
+   "Makan fullboard",
+   "Transportasi (bus/minibus/mobil)",
+   "Perlengkapan"
+  ],
+  "tidak": [
+   "Keperluan pribadi",
+   "Kelebihan bagasi",
+   "Pembuatan paspor",
+   "Force majeure",
+   "Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)",
+   "Vaksin meningitis",
+   "Vaksin polio",
+   "Keperluan di luar paket"
+  ],
+  "slug": "umroh-awal-ramadhan-2027-jakarta"
+ },
+ {
+  "id": "paket-itikaf-ramadhan-jkt",
+  "kota": "jkt",
+  "jenis": "ramadhan",
+  "poster": "assets/Paket/itikaf-ramadhan-2027-jkt.jpg",
+  "thumb": "assets/Paket/itikaf-ramadhan-2027-jkt.webp",
+  "alt": "Poster Umroh I’tikaf Ramadhan 16 hari, Ramadhan 2027, berangkat dari Jakarta, Saudia Airlines, Rp 43,9 juta per orang",
+  "hari": "16 hari",
+  "tanggal": "Ramadhan 2027",
+  "dari": "Jakarta",
+  "judul": "Umroh I’tikaf Ramadhan",
+  "sorot": "Lebaran di Makkah",
+  "facts": [
+   {
+    "k": "Maskapai",
+    "v": "Saudia Airlines"
+   },
+   {
+    "k": "Hotel Makkah",
+    "v": "Elaf Diamond / Elaf Ar Rayyan (★3) atau setaraf"
+   },
+   {
+    "k": "Hotel Madinah",
+    "v": "Kayan Al Massi / Rose Holiday (★3) atau setaraf"
+   }
+  ],
+  "harga": "Rp 43,9 juta",
+  "dp": "",
+  "daftar": "Umroh I’tikaf Ramadhan Ramadhan 2027 (dari Jakarta)",
+  "catatan": "I’tikaf di bulan Ramadhan dan merayakan Idul Fitri di Makkah. Gratis sahur dan buka puasa di hotel.",
+  "termasuk": [
+   "Tiket pesawat PP dari Jakarta",
+   "Visa umroh",
+   "City tour Madinah",
+   "City tour Makkah",
+   "Hotel Makkah bintang 3, gratis sahur & buka puasa",
+   "Hotel Madinah bintang 3, gratis sahur & buka puasa",
+   "Handling setiap bandara",
+   "Transportasi bus",
+   "Muthawif kegiatan umroh",
+   "Siskopatuh & ID card",
+   "Full perlengkapan",
+   "Air zamzam 5 liter"
+  ],
+  "tidak": [
+   "Perlengkapan pribadi",
+   "Paspor & vaksin",
+   "Upgrade tiket / hotel",
+   "Tiket teleferik",
+   "Force majeure"
+  ],
+  "slug": "umroh-itikaf-ramadhan-2027-jakarta"
+ }
+]
