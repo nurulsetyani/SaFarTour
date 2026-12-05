@@ -1622,6 +1622,36 @@
       -webkit-box-shadow: 0 0 0 1000px #fff inset !important;
       -webkit-text-fill-color: var(--ink) !important;
     }
+    /* ── Info keberangkatan terdekat di hero ── */
+    .hero-next {
+      display: inline-flex; align-items: stretch; flex-wrap: wrap; justify-content: center;
+      margin-top: 2.25rem; text-decoration: none; color: #FBF8F1;
+      background: rgba(20,14,8,0.42); border: 1px solid rgba(245,200,90,0.28);
+      border-radius: 18px; overflow: hidden;
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      opacity: 0; transform: translateY(14px); animation: fadeUp 0.9s 1.05s ease forwards;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+    .hero-next:hover { border-color: rgba(245,200,90,0.6); background: rgba(20,14,8,0.55); }
+    .hero-next:focus-visible { outline: 2px solid var(--gold-glow); outline-offset: 3px; }
+    .hero-next:active { transform: scale(0.99); }
+    .hn-item { display: flex; flex-direction: column; gap: 0.15rem; text-align: left; padding: 0.8rem 1.3rem; border-right: 1px solid rgba(255,255,255,0.12); }
+    .hn-k { font-size: 0.74rem; color: rgba(251,248,241,0.68); }
+    .hn-v { font-family: 'Fraunces', serif; font-size: 1.15rem; font-weight: 500; color: #FBF8F1; letter-spacing: -0.01em; }
+    .hn-go { display: flex; align-items: center; gap: 0.4rem; padding: 0 1.3rem; font-size: 0.82rem; font-weight: 600; color: var(--gold-glow); }
+    @media (max-width: 640px) {
+      .hero-next { display: grid; grid-template-columns: 1fr 1fr; width: 100%; margin-top: 1.5rem; border-radius: 16px; }
+      .hn-item { padding: 0.7rem 0.9rem; border-right: 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+      .hn-item:first-child { border-right: 1px solid rgba(255,255,255,0.12); }
+      .hn-item.hn-dp { display: none; }
+      .hn-v { font-size: 1rem; }
+      .hn-go { grid-column: 1 / -1; justify-content: center; padding: 0.7rem; }
+      /* Header HP: nomor PPIU sudah ada di hero, jadi disembunyikan di sini */
+      .nav-brand-ppiu { display: none; }
+      .nav-brand-name { font-size: 0.98rem !important; }
+      .nav-brand-sub { font-size: 0.56rem !important; letter-spacing: 0.14em !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { .hero-next { opacity: 1 !important; transform: none !important; animation: none !important; } }
   </style>
 </head>
 <body>
@@ -1641,7 +1671,7 @@
     <div class="nav-links" id="desktopNav">
       <a href="#tentang"  class="nav-link">Tentang</a>
       <a href="#paket"    class="nav-link">Paket</a>
-      <a href="#why"      class="nav-link">Why Us</a>
+      <a href="#why"      class="nav-link">Keunggulan</a>
       <a href="#galeri"   class="nav-link">Galeri</a>
       <a href="#oleh"     class="nav-link">Oleh-Oleh</a>
       <a href="#testimoni" class="nav-link">Testimoni</a>
@@ -1664,7 +1694,7 @@
   <button id="closeMenu" aria-label="Tutup menu" style="position:absolute; top:1.5rem; right:1.75rem; background:none; border:none; color:var(--ink); cursor:pointer; font-size:1.6rem; line-height:1;">✕</button>
   <a href="#tentang"  class="mob-nav-link" onclick="closeMob()">Tentang</a>
   <a href="#paket"    class="mob-nav-link" onclick="closeMob()">Paket</a>
-  <a href="#why"      class="mob-nav-link" onclick="closeMob()">Why Us</a>
+  <a href="#why"      class="mob-nav-link" onclick="closeMob()">Keunggulan</a>
   <a href="#galeri"   class="mob-nav-link" onclick="closeMob()">Galeri</a>
   <a href="#oleh"     class="mob-nav-link" onclick="closeMob()">Oleh-Oleh</a>
   <a href="#testimoni" class="mob-nav-link" onclick="closeMob()">Testimoni</a>
@@ -1682,16 +1712,12 @@
   <div class="hero-fadeout"></div>
 
   <div class="hero-content">
-    <div class="hero-badge">
-      <span class="dot"></span>
-      Terpercaya · Izin Resmi Kemenag RI
-    </div>
 
-    <h1>Paket Umroh <em>Terpercaya</em> <br> Menuju Baitullah Bersama Kami</h1>
+    <h1>Umroh resmi dari Pangkalpinang <br>dan Jakarta</h1>
 
     <p class="hero-sub">
-      Wujudkan ibadah Umrah impian Anda dengan pembimbing tersertifikasi,
-      akomodasi premium strategis dekat Masjidil Haram, dan pendampingan menyeluruh.
+      Penyelenggara umroh berizin Kemenag, PPIU 27062200296520002. Pembimbing bersertifikat,
+      hotel dekat Masjidil Haram, dan pendampingan dari manasik sampai pulang.
     </p>
 
     <div class="hero-cta">
@@ -1704,6 +1730,13 @@
       </a>
     </div>
 
+    <a class="hero-next" id="heroNext" href="#paket-reguler-jan27-pgk">
+      <span class="hn-item"><span class="hn-k">Berangkat terdekat</span><span class="hn-v" data-hn="date">12 Januari 2027</span></span>
+      <span class="hn-item"><span class="hn-k" data-hn="title">Umroh Reguler, dari Pangkalpinang</span><span class="hn-v" data-hn="price">Rp 35,1 juta</span></span>
+      <span class="hn-item hn-dp"><span class="hn-k">Uang muka</span><span class="hn-v" data-hn="dp">Rp 5 juta</span></span>
+      <span class="hn-go">Lihat jadwal <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </a>
+
   </div>
 </section>
 
@@ -1714,9 +1747,8 @@
     <div class="about-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center;">
 
       <div class="reveal-l">
-        <div class="eyebrow">Tentang Kami</div>
         <h2 class="sec-title" style="margin-top:1rem;">
-          Mitra Ibadah <em>Terpercaya</em><br>Menuju Tanah Suci
+          Mitra ibadah Anda<br>menuju Tanah Suci
         </h2>
         <div class="ornament">
           <div class="line"></div>
@@ -1767,9 +1799,8 @@
         <p class="rute-hint" id="globeHint" hidden>Geser globe untuk memutarnya</p>
       </div>
       <div class="rute-copy">
-        <div class="eyebrow light reveal">Kantor Kami</div>
         <h2 class="sec-title reveal" id="rute-title" style="margin-top:1rem;">
-          Dari Tanah Air<br>sampai <em>Tanah Suci</em>
+          Tiga kantor, dari<br>Pangkalpinang sampai Makkah
         </h2>
         <p class="reveal">
           Tim kami di Pangkalpinang dan Jakarta membantu persiapan Anda hingga hari keberangkatan.
@@ -1808,9 +1839,8 @@
   <div class="mesh-soft"></div>
   <div class="section-wrap" style="z-index:1;">
     <div style="text-align:center; margin-bottom:2.5rem;">
-      <div class="eyebrow centered reveal">Paket Pilihan</div>
       <h2 class="sec-title reveal" style="margin-top:1rem;">
-        Jadwal Keberangkatan<br><em>Umroh 2027</em>
+        Jadwal keberangkatan<br>umroh 2027
       </h2>
       <p class="reveal" style="margin-top:1rem; max-width:560px; margin-left:auto; margin-right:auto; color:var(--muted); line-height:1.75; font-size:0.95rem;">
         Bandingkan tanggal, hotel, maskapai, dan harga setiap paket. Ketuk <strong style="color:var(--ink); font-weight:600;">Lihat detail</strong> untuk fasilitas lengkap, atau daftar langsung lewat WhatsApp.
@@ -2001,9 +2031,8 @@
   <div class="mesh-soft"></div>
   <div class="section-wrap" style="z-index:1;">
     <div style="text-align:center; margin-bottom:4rem; max-width:640px; margin-left:auto; margin-right:auto;">
-      <div class="eyebrow centered reveal">Why Us</div>
       <h2 class="sec-title reveal" style="margin-top:1rem;">
-        Kepercayaan Ribuan<br>Jamaah <em>Berbicara</em>
+        Kenapa jamaah<br>memilih kami
       </h2>
       <p class="reveal" style="margin-top:1rem; color:var(--muted); line-height:1.75; font-size:0.95rem;">
         Enam komitmen utama yang menjadikan setiap perjalanan ibadah Anda tenang, terencana, dan bermakna.
@@ -2082,9 +2111,8 @@
 
   <div class="section-wrap" style="z-index:1;">
     <div style="text-align:center; margin-bottom:3.5rem; max-width:640px; margin-left:auto; margin-right:auto;">
-      <div class="eyebrow centered light reveal">Testimoni Jamaah</div>
       <h2 class="sec-title light reveal" style="margin-top:1rem;">
-        Kata Mereka yang Telah<br><em>Bersama Kami</em>
+        Kata jamaah<br>yang sudah berangkat
       </h2>
       <p class="reveal" style="margin-top:1rem; color:rgba(251,248,241,0.55); line-height:1.75; font-size:0.95rem;">
         Cerita dan kesan tulus dari jamaah yang telah merasakan perjalanan ibadah bersama Salamah Farhah.
@@ -2118,9 +2146,8 @@
   <div class="mesh-soft"></div>
   <div class="section-wrap" style="z-index:1;">
     <div style="text-align:center; margin-bottom:3rem; max-width:640px; margin-left:auto; margin-right:auto;">
-      <div class="eyebrow centered reveal">Galeri</div>
       <h2 class="sec-title reveal" style="margin-top:0.75rem;">
-        Kenangan <em>Perjalanan Suci</em>
+        Dokumentasi perjalanan
       </h2>
       <p class="reveal" style="margin-top:0.85rem; color:var(--muted); font-size:0.95rem; line-height:1.7;">
         Potret momen spiritual jamaah kami di Tanah Suci dan destinasi wisata religi dunia.
@@ -2166,9 +2193,8 @@
   <div class="section-wrap" style="z-index:1;">
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center;" class="about-grid">
       <div class="reveal-l">
-        <div class="eyebrow">Oleh-Oleh</div>
         <h2 class="sec-title" style="margin-top:1rem;">
-          Kenang-kenangan<br><em>dari Tanah Suci</em>
+          Oleh-oleh<br>dari Tanah Suci
         </h2>
         <div class="ornament">
           <div class="line"></div>
@@ -2218,9 +2244,8 @@
     <div class="contact-grid" style="display:grid; grid-template-columns:1fr 1.1fr; gap:4rem; align-items:center;">
 
       <div class="reveal-l">
-        <div class="eyebrow light">Hubungi Kami</div>
         <h2 class="sec-title light" style="margin-top:1rem; margin-bottom:1.25rem;">
-          Siap Memulai Perjalanan<br><em>Spiritual Anda?</em>
+          Tanya jadwal dan biaya<br>lewat WhatsApp
         </h2>
         <p style="color:rgba(251,248,241,0.6); line-height:1.8; margin-bottom:2.5rem; font-size:0.95rem;">
           Konsultasikan kebutuhan ibadah Anda dengan tim kami. Gratis, tanpa komitmen. Kami siap membantu merencanakan perjalanan suci yang sempurna.
@@ -2293,9 +2318,8 @@
 <section id="maskapai" class="sec-light" style="padding:5rem 0;">
   <div class="section-wrap">
     <div style="text-align:center; margin-bottom:2.5rem;" class="reveal">
-      <div class="eyebrow centered">Mitra Penerbangan</div>
       <h2 style="font-family:'Fraunces', serif; font-size:clamp(1.7rem, 3.4vw, 2.6rem); font-weight:400; color:var(--ink); letter-spacing:-0.02em; margin-top:0.85rem;">
-        Maskapai <em style="font-style:italic; color:var(--maroon); font-weight:300;">Penerbangan</em>
+        Maskapai penerbangan
       </h2>
     </div>
   </div>
@@ -2361,7 +2385,7 @@
         <div style="display:flex; flex-direction:column;">
           <a href="#tentang"   class="foot-link">Tentang</a>
           <a href="#paket"     class="foot-link">Paket</a>
-          <a href="#why"       class="foot-link">Why Us</a>
+          <a href="#why"       class="foot-link">Keunggulan</a>
           <a href="#galeri"    class="foot-link">Galeri</a>
           <a href="#oleh"      class="foot-link">Oleh-Oleh</a>
           <a href="#testimoni" class="foot-link">Testimoni</a>
@@ -2765,6 +2789,19 @@ function sendToWA(e) {
   if (!('IntersectionObserver' in window)) { vids.forEach(load); return; }
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } }), { rootMargin: '300px 0px' });
   vids.forEach(v => io.observe(v));
+})();
+
+// Info "berangkat terdekat" di hero diambil dari kartu paket pertama
+(() => {
+  const card = document.querySelector('#pkGrid .pk-card'); const box = document.getElementById('heroNext');
+  if (!card || !box) return;
+  const t = s => (card.querySelector(s)?.textContent || '').trim();
+  const set = (k, v) => { const el = box.querySelector('[data-hn="' + k + '"]'); if (el && v) el.textContent = v; };
+  set('date', t('.pk-date'));
+  set('title', [t('.pk-title'), t('.pk-from')].filter(Boolean).join(', '));
+  set('price', t('.pk-price-num'));
+  set('dp', t('.pk-dp').replace(/^DP\s*/, ''));
+  if (card.id) box.href = '#' + card.id;
 })();
 </script>
 </body>
