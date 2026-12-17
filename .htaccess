@@ -34,8 +34,8 @@ AddType "text/plain; charset=utf-8" .txt
 <IfModule mod_headers.c>
   # Halaman: tunjukkan llms.txt dan MCP server card ke agen (RFC 8288)
   <FilesMatch "^index\.(html|md)$">
-    Header append Vary Accept
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+    Header merge Vary Accept
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"'
   </FilesMatch>
   # MCP server card boleh dibaca dari mana saja
   <FilesMatch "^server-card\.json$">
