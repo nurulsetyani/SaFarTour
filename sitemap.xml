@@ -6,7 +6,7 @@
   <!-- Beranda -->
   <url>
     <loc>https://salamahfarhahtt.com/</loc>
-    <lastmod>2026-04-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="id" href="https://salamahfarhahtt.com/"/>
@@ -96,6 +96,30 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <!-- Halaman: Tentang Kami -->
+  <url>
+    <loc>https://salamahfarhahtt.com/about/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Halaman: Kontak -->
+  <url>
+    <loc>https://salamahfarhahtt.com/contact/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Halaman: Syarat &amp; Ketentuan -->
+  <url>
+    <loc>https://salamahfarhahtt.com/terms/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 
 </urlset>

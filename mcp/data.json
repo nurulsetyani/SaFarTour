@@ -1,0 +1,116 @@
+{
+  "updated": "2026-12-17",
+  "business": {
+    "name": "Salamah Farhah Tour Travel",
+    "legal_name": "PT Salamah Farhah Tour Travel",
+    "also_known_as": ["SaFar Tour & Travel", "Salamah Farhah"],
+    "description": "Penyelenggara Perjalanan Ibadah Umrah (PPIU) resmi Kemenag RI. Paket umroh reguler, Ramadhan, private, dan visa umroh dari Pangkalpinang dan Jakarta.",
+    "ppiu_license": "27062200296520002",
+    "memberships": ["ASPHIRASI"],
+    "website": "https://salamahfarhahtt.com/",
+    "pages": {
+      "about": "https://salamahfarhahtt.com/about/",
+      "contact": "https://salamahfarhahtt.com/contact/",
+      "terms": "https://salamahfarhahtt.com/terms/",
+      "packages": "https://salamahfarhahtt.com/#paket",
+      "faq": "https://salamahfarhahtt.com/faq/",
+      "offices": "https://salamahfarhahtt.com/alamat/"
+    }
+  },
+  "contact": {
+    "phone": "+6285747746260",
+    "whatsapp": "6285747746260",
+    "whatsapp_url": "https://wa.me/6285747746260",
+    "email": "salamahfarhahtt@gmail.com",
+    "opening_hours": "Senin–Sabtu, 08.00–20.00 WIB",
+    "payment_account": "Bank Syariah Indonesia (BSI) 7202701161 a.n. PT Salamah Farhah Tour Travel. Hanya transfer ke rekening perusahaan ini.",
+    "social": {
+      "instagram": "https://www.instagram.com/salamahfarhahtt",
+      "tiktok": "https://www.tiktok.com/@salamahfarhahtt",
+      "facebook": "https://www.facebook.com/salamahfarhahtt",
+      "x": "https://x.com/salmahfarhahtt"
+    }
+  },
+  "offices": [
+    {
+      "city": "Pangkalpinang",
+      "role": "Kantor pusat, Bangka Belitung",
+      "address": "Jl. Rustam Effendi, Kel. Lontong Pancur, Kec. Pangkal Balam, Kota Pangkalpinang 33117",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Jl.+Rustam+Effendi,+Lontong+Pancur,+Pangkal+Balam,+Pangkalpinang+33117"
+    },
+    {
+      "city": "Jakarta (Depok)",
+      "role": "Kantor perwakilan",
+      "address": "Villa Amabel Blok A No. 1, Jl. Raya Kalimulya, Cilodong, Depok",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa+Amabel+Blok+A+No.+1,+Jl.+Raya+Kalimulya,+Cilodong,+Depok"
+    },
+    {
+      "city": "Makkah",
+      "role": "Perwakilan di Tanah Suci, Arab Saudi",
+      "address": "Serasa Restaurant (Restoran Indonesia), Makkah Al-Mukarramah",
+      "maps_url": "https://maps.app.goo.gl/pvGx3NC7nsb9A4qJA"
+    }
+  ],
+  "packages": [
+    {
+      "id": "reguler-12jan2027-pgk",
+      "name": "Umroh Reguler",
+      "departure_date": "2027-01-12",
+      "departure_city": "Pangkalpinang",
+      "duration_days": 12,
+      "price_idr": 35100000,
+      "down_payment_idr": 5000000,
+      "airline": "Garuda Indonesia",
+      "hotels": { "makkah": "Sawaed Al Khayr, 7 malam", "madinah": "Durrat Al Madinah, 3 malam" },
+      "highlights": "Umroh wajib 1x + umroh sunnah/badal 2x. Makan fullboard. Gratis Tour Thaif + kereta gantung.",
+      "included": ["Visa umroh", "Asuransi perjalanan + Siskopatuh", "Tiket Pangkalpinang–Jeddah PP", "Bagasi 2 pcs / 23 kg", "Handling bandara", "Muthowwif", "Tour leader", "Manasik", "Air zamzam 5 liter", "City tour Makkah + Museum Wahyu", "City tour Madinah", "Makan fullboard", "Hotel Jakarta", "Hotel Makkah & Madinah", "Transportasi", "Perlengkapan", "Tour Thaif + kereta gantung"],
+      "excluded": ["Keperluan pribadi", "Kelebihan bagasi", "Pembuatan paspor", "Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)", "Vaksin meningitis", "Vaksin polio", "Keperluan di luar paket"]
+    },
+    {
+      "id": "awal-ramadhan-13feb2027-pgk",
+      "name": "Umroh Awal Ramadhan",
+      "departure_date": "2027-02-13",
+      "departure_city": "Pangkalpinang",
+      "duration_days": 12,
+      "price_idr": 39900000,
+      "down_payment_idr": 5000000,
+      "airline": "Garuda Indonesia & Saudia",
+      "hotels": { "makkah": "Jada Ajyad atau setaraf", "madinah": "Hayyat International atau setaraf" },
+      "highlights": "Makan fullboard. City tour Makkah dan Madinah.",
+      "included": ["Visa umroh", "Asuransi perjalanan + Siskopatuh", "Tiket Pangkalpinang–Jeddah PP", "Bagasi Pangkalpinang–Jakarta–Jeddah PP", "Handling bandara", "Muthowwif", "Tour leader", "Manasik", "Air zamzam 5 liter", "City tour Makkah + Madinah", "Makan fullboard", "Transportasi", "Perlengkapan"],
+      "excluded": ["Keperluan pribadi", "Kelebihan bagasi", "Pembuatan paspor", "Force majeure", "Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)", "Vaksin meningitis", "Vaksin polio", "Keperluan di luar paket"]
+    },
+    {
+      "id": "awal-ramadhan-13feb2027-jkt",
+      "name": "Umroh Awal Ramadhan",
+      "departure_date": "2027-02-13",
+      "departure_city": "Jakarta",
+      "duration_days": 12,
+      "price_idr": 36500000,
+      "down_payment_idr": 5000000,
+      "airline": "Garuda Indonesia & Saudia",
+      "hotels": { "makkah": "Jada Ajyad atau setaraf", "madinah": "Hayyat International atau setaraf" },
+      "highlights": "Makan fullboard. City tour Makkah dan Madinah.",
+      "included": ["Visa umroh", "Asuransi perjalanan + Siskopatuh", "Tiket Jakarta–Jeddah PP", "Bagasi Jakarta–Jeddah PP", "Handling bandara", "Muthowwif", "Tour leader", "Manasik", "Air zamzam 5 liter", "City tour Makkah + Madinah", "Makan fullboard", "Transportasi", "Perlengkapan"],
+      "excluded": ["Keperluan pribadi", "Kelebihan bagasi", "Pembuatan paspor", "Force majeure", "Kereta cepat Makkah–Madinah (+Rp 1.000.000/trip)", "Vaksin meningitis", "Vaksin polio", "Keperluan di luar paket"]
+    },
+    {
+      "id": "itikaf-ramadhan-2027-jkt",
+      "name": "Umroh I'tikaf Ramadhan (Lebaran di Makkah)",
+      "departure_date": "2027 (akhir Ramadhan)",
+      "departure_city": "Jakarta",
+      "duration_days": 16,
+      "price_idr": 43900000,
+      "down_payment_idr": null,
+      "airline": "Saudia Airlines",
+      "hotels": { "makkah": "Elaf Diamond / Elaf Ar Rayyan (bintang 3) atau setaraf", "madinah": "Kayan Al Massi / Rose Holiday (bintang 3) atau setaraf" },
+      "highlights": "I'tikaf di akhir Ramadhan dan Idul Fitri di Makkah. Gratis sahur dan buka puasa di hotel.",
+      "included": ["Tiket pesawat PP dari Jakarta", "Visa umroh", "City tour Madinah", "City tour Makkah", "Hotel Makkah bintang 3, sahur & buka puasa", "Hotel Madinah bintang 3, sahur & buka puasa", "Handling setiap bandara", "Transportasi bus", "Muthawif kegiatan umroh", "Siskopatuh & ID card", "Full perlengkapan", "Air zamzam 5 liter"],
+      "excluded": ["Perlengkapan pribadi", "Paspor & vaksin", "Upgrade tiket / hotel", "Tiket teleferik", "Force majeure"]
+    }
+  ],
+  "other_services": [
+    { "name": "Umrah Private", "description": "Untuk keluarga atau kelompok terbatas. Jadwal fleksibel dengan pembimbing pribadi. Harga dan jadwal lewat WhatsApp." },
+    { "name": "Visa Umroh", "description": "Season 1448 H. Mulai $137/pax, visa saja $124/pax. Paket grup mulai 35 pax." }
+  ]
+}

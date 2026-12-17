@@ -18,3 +18,27 @@
   Require all denied
 </FilesMatch>
 RedirectMatch 404 ^/tools(/|$)
+
+# ── Untuk agen AI ─────────────────────────────────────────────
+# Tipe konten untuk Markdown dan llms.txt
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
+
+# Beranda versi Markdown bila agen meminta Accept: text/markdown
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^(index\.html)?$ index.md [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Halaman: tunjukkan llms.txt dan MCP server card ke agen (RFC 8288)
+  <FilesMatch "^index\.(html|md)$">
+    Header append Vary Accept
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+  </FilesMatch>
+  # MCP server card boleh dibaca dari mana saja
+  <FilesMatch "^server-card\.json$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>

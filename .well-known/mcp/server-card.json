@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "salamahfarhahtt",
+    "title": "Salamah Farhah Tour Travel",
+    "version": "1.0.0"
+  },
+  "name": "salamahfarhahtt",
+  "title": "Salamah Farhah Tour Travel",
+  "description": "Read-only information about Salamah Farhah Tour Travel, a licensed Indonesian umrah operator (PPIU 27062200296520002): umrah packages and prices, contact details, offices, and pre-filled WhatsApp inquiry links.",
+  "websiteUrl": "https://salamahfarhahtt.com/",
+  "endpoint": "https://salamahfarhahtt.com/mcp/",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://salamahfarhahtt.com/mcp/"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://salamahfarhahtt.com/mcp/" }
+  ],
+  "authentication": { "required": false, "schemes": [] },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "tools": [
+    { "name": "list_umrah_packages", "description": "List scheduled umrah packages with date, departure city, airline, hotels and price per person (IDR)." },
+    { "name": "get_package_details", "description": "Full details of one package, including what is and is not included." },
+    { "name": "get_contact_info", "description": "PPIU license, phone, WhatsApp, email, opening hours, official payment account and office addresses." },
+    { "name": "create_whatsapp_inquiry_link", "description": "Build a wa.me link with a pre-filled inquiry. Sends nothing." }
+  ],
+  "resources": [],
+  "prompts": []
+}

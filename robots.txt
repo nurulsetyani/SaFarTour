@@ -5,6 +5,12 @@
 User-agent: *
 Allow: /
 
+# Penggunaan konten oleh mesin pencari dan AI (https://contentsignals.org)
+# search=yes: boleh diindeks dan ditampilkan di hasil pencarian
+# ai-input=yes: boleh dibaca asisten AI untuk menjawab pertanyaan pengguna
+# ai-train=no: tidak untuk melatih model AI
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
 # Hindari kanibalisasi crawler dari folder build/dev
 Disallow: /node_modules/
 Disallow: /temporary screenshots/

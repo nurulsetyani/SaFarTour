@@ -26,6 +26,8 @@
   <link rel="canonical" href="https://salamahfarhahtt.com/">
   <link rel="alternate" hreflang="id" href="https://salamahfarhahtt.com/">
   <link rel="alternate" hreflang="x-default" href="https://salamahfarhahtt.com/">
+  <link rel="alternate" type="text/markdown" href="https://salamahfarhahtt.com/index.md" title="Versi Markdown untuk agen AI">
+  <link rel="describedby" type="text/plain" href="https://salamahfarhahtt.com/llms.txt">
 
   <!-- Favicons -->
   <link rel="icon" href="assets/icon-48.png" type="image/png" sizes="48x48">
@@ -2373,24 +2375,24 @@
       </div>
 
       <div class="reveal-r card" style="padding:2.25rem; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.09); backdrop-filter:blur(12px);">
-        <form id="kontakForm" style="display:flex; flex-direction:column; gap:1rem;" onsubmit="sendToWA(event)">
+        <form id="kontakForm" style="display:flex; flex-direction:column; gap:1rem;" onsubmit="sendToWA(event)" toolname="send_whatsapp_inquiry" tooldescription="Siapkan pesan konsultasi atau pertanyaan umroh ke Salamah Farhah Tour Travel. Membuka WhatsApp dengan pesan yang sudah terisi; pengguna sendiri yang menekan kirim.">
           <div>
             <label class="form-label" for="f_nama" style="color:rgba(251,248,241,0.55);">Nama Lengkap</label>
-            <input id="f_nama" name="nama" type="text" placeholder="Contoh: Muhammad Ahmad" class="form-field" required autocomplete="name" style="background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;">
+            <input id="f_nama" name="nama" type="text" toolparamdescription="Nama lengkap pengirim" placeholder="Contoh: Muhammad Ahmad" class="form-field" required autocomplete="name" style="background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;">
           </div>
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;" class="fg">
             <div>
               <label class="form-label" for="f_tel" style="color:rgba(251,248,241,0.55);">No. WhatsApp</label>
-              <input id="f_tel" name="tel" type="tel" placeholder="08xxxxxxxxxx" class="form-field" required autocomplete="tel" style="background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;">
+              <input id="f_tel" name="tel" type="tel" toolparamdescription="Nomor WhatsApp pengirim, contoh 08123456789" placeholder="08xxxxxxxxxx" class="form-field" required autocomplete="tel" style="background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;">
             </div>
             <div>
               <label class="form-label" for="f_email" style="color:rgba(251,248,241,0.55);">Email (opsional)</label>
-              <input id="f_email" name="email" type="email" placeholder="nama@email.com" class="form-field" autocomplete="email" style="background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;">
+              <input id="f_email" name="email" type="email" toolparamdescription="Email pengirim (opsional)" placeholder="nama@email.com" class="form-field" autocomplete="email" style="background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;">
             </div>
           </div>
           <div>
             <label class="form-label" for="f_pesan" style="color:rgba(251,248,241,0.55);">Pesan Anda</label>
-            <textarea id="f_pesan" name="pesan" placeholder="Tuliskan pertanyaan atau kebutuhan Anda..." class="form-field" rows="4" required style="resize:vertical; background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;"></textarea>
+            <textarea id="f_pesan" name="pesan" toolparamdescription="Pertanyaan atau kebutuhan, misalnya paket yang diminati" placeholder="Tuliskan pertanyaan atau kebutuhan Anda..." class="form-field" rows="4" required style="resize:vertical; background:rgba(255,255,255,0.04); border-color:rgba(255,255,255,0.12); color:#fff;"></textarea>
           </div>
           <button type="submit" id="submitBtn" class="btn-gold" style="justify-content:center; padding:1rem; font-size:0.9rem; width:100%; margin-top:0.5rem;">
             Kirim Pesan via WhatsApp
@@ -2473,7 +2475,7 @@
       <div>
         <h5 style="font-family:'Plus Jakarta Sans', sans-serif; font-size:0.9rem; font-weight:600; color:#fff; margin-bottom:1.1rem; letter-spacing:0.02em;">Navigasi</h5>
         <div style="display:flex; flex-direction:column;">
-          <a href="#tentang"   class="foot-link">Tentang</a>
+          <a href="about/"     class="foot-link">Tentang kami</a>
           <a href="#paket"     class="foot-link">Paket</a>
           <a href="#why"       class="foot-link">Keunggulan</a>
           <a href="#galeri"    class="foot-link">Galeri</a>
@@ -2481,6 +2483,7 @@
           <a href="#testimoni" class="foot-link">Testimoni</a>
           <a href="faq/"       class="foot-link">Pertanyaan umum</a>
           <a href="alamat/"    class="foot-link">Alamat kantor</a>
+          <a href="contact/"   class="foot-link">Kontak</a>
         </div>
       </div>
 
@@ -2504,6 +2507,7 @@
             <div style="font-size:0.62rem; letter-spacing:0.16em; text-transform:uppercase; color:rgba(251,248,241,0.35); margin-bottom:0.2rem;">Terdaftar</div>
             <div style="font-size:0.82rem; color:rgba(251,248,241,0.6);">Kemenag RI · ASPHIRASI</div>
           </div>
+          <a href="terms/" class="foot-link">Syarat &amp; ketentuan</a>
         </div>
       </div>
     </div>
@@ -2774,6 +2778,10 @@ function sendToWA(e) {
   text    += "\nPesan   :\n" + pesan;
 
   const url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+  // Dipanggil agen AI lewat WebMCP: kembalikan tautan, pengguna sendiri yang mengirim pesannya
+  if (e.agentInvoked && typeof e.respondWith === 'function') {
+    e.respondWith(Promise.resolve({ content: [{ type: 'text', text: 'Buka tautan ini untuk mengirim pesan lewat WhatsApp (belum terkirim): ' + url }] }));
+  }
   window.open(url, '_blank', 'noopener,noreferrer');
 
   const btn = document.getElementById('submitBtn');
@@ -2782,6 +2790,47 @@ function sendToWA(e) {
   btn.disabled = true;
   setTimeout(() => { btn.innerHTML = orig; btn.disabled = false; }, 2200);
 }
+</script>
+<script>
+/* ── WebMCP: tool untuk agen AI di browser (navigator.modelContext) ──
+   Data dari /mcp/data.json, yang juga dipakai server MCP di /mcp/. */
+(() => {
+  const mc = navigator.modelContext;
+  if (!mc || typeof mc.registerTool !== 'function') return;
+  let cache;
+  const data = () => cache || (cache = fetch('/mcp/data.json', { cache: 'no-cache' }).then(r => r.json()));
+  const out = v => ({ content: [{ type: 'text', text: JSON.stringify(v, null, 2) }] });
+  const tools = [
+    {
+      name: 'list_umrah_packages',
+      description: 'Daftar paket umroh Salamah Farhah Tour Travel yang dijadwalkan: tanggal, kota keberangkatan, durasi, maskapai, hotel, harga per orang (IDR), serta fasilitas termasuk dan tidak termasuk. Bisa difilter kota keberangkatan atau harga maksimal.',
+      inputSchema: { type: 'object', properties: {
+        departure_city: { type: 'string', description: 'Kota keberangkatan, misalnya "Pangkalpinang" atau "Jakarta".' },
+        max_price_idr: { type: 'integer', description: 'Harga maksimal per orang dalam rupiah.' }
+      } },
+      annotations: { readOnlyHint: true },
+      async execute({ departure_city, max_price_idr } = {}) {
+        const d = await data();
+        const city = (departure_city || '').trim().toLowerCase();
+        const pk = d.packages.filter(p => (!city || p.departure_city.toLowerCase().includes(city)) && (!max_price_idr || p.price_idr <= max_price_idr));
+        return out({ packages: pk, other_services: d.other_services, prices: 'per orang, rupiah', updated: d.updated });
+      }
+    },
+    {
+      name: 'get_contact_info',
+      description: 'Identitas resmi (izin PPIU), telepon, WhatsApp, email, jam operasional, rekening pembayaran resmi, dan alamat kantor Salamah Farhah Tour Travel.',
+      inputSchema: { type: 'object', properties: {} },
+      annotations: { readOnlyHint: true },
+      async execute() {
+        const d = await data();
+        return out({ business: d.business, contact: d.contact, offices: d.offices });
+      }
+    }
+  ];
+  for (const tool of tools) {
+    try { mc.registerTool(tool); } catch (err) { console.warn('WebMCP registerTool gagal:', tool.name, err); }
+  }
+})();
 </script>
 <script type="module">
   // Globe rute: dimuat hanya saat bagian #rute mendekati layar

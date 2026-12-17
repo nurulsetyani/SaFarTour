@@ -1,0 +1,31 @@
+# Salamah Farhah Tour Travel
+
+> Travel umroh resmi Kemenag RI (PPIU 27062200296520002), member ASPHIRASI, dengan kantor pusat di Pangkalpinang (Bangka Belitung), kantor perwakilan di Depok (Jakarta), dan perwakilan di Makkah. Menyediakan paket umroh reguler, umroh Ramadhan, umroh private, dan visa umroh. Pendaftaran dan konsultasi lewat WhatsApp +62 857-4774-6260.
+
+Situs ini berbahasa Indonesia. Harga dalam rupiah, per orang. Pembayaran hanya ke rekening perusahaan: BSI 7202701161 a.n. PT Salamah Farhah Tour Travel.
+
+## Halaman utama
+
+- [Beranda](https://salamahfarhahtt.com/): profil singkat, jadwal paket umroh 2027, keunggulan, galeri, testimoni, dan formulir kontak
+- [Versi Markdown beranda](https://salamahfarhahtt.com/index.md): isi beranda dalam Markdown, ringkas untuk agen AI
+- [Paket umroh](https://salamahfarhahtt.com/#paket): tanggal, kota keberangkatan, maskapai, hotel, harga, fasilitas termasuk dan tidak termasuk
+- [Pertanyaan umum](https://salamahfarhahtt.com/faq/): biaya, DP, rekening resmi, dokumen, paspor, vaksin, bagasi, dan cara mendaftar
+
+## Tentang perusahaan
+
+- [Tentang kami](https://salamahfarhahtt.com/about/): profil perusahaan, izin PPIU, layanan, dan cara memverifikasi izin
+- [Kontak](https://salamahfarhahtt.com/contact/): telepon, WhatsApp, email, jam operasional, dan media sosial
+- [Alamat kantor](https://salamahfarhahtt.com/alamat/): kantor Pangkalpinang, Jakarta (Depok), dan Makkah dengan tautan Google Maps
+- [Syarat dan ketentuan](https://salamahfarhahtt.com/terms/): pendaftaran, pembayaran, harga, dokumen, kesehatan, bagasi, dan privasi
+
+## Untuk agen AI
+
+- [MCP server](https://salamahfarhahtt.com/mcp/): server MCP (Streamable HTTP, hanya-baca) dengan tool list_umrah_packages, get_package_details, get_contact_info, create_whatsapp_inquiry_link
+- [MCP server card](https://salamahfarhahtt.com/.well-known/mcp/server-card.json): deskripsi server MCP
+- [Data paket dan kontak (JSON)](https://salamahfarhahtt.com/mcp/data.json): data yang sama dalam bentuk JSON
+
+## Opsional
+
+- [Sitemap](https://salamahfarhahtt.com/sitemap.xml)
+- [Instagram](https://www.instagram.com/salamahfarhahtt)
+- [TikTok](https://www.tiktok.com/@salamahfarhahtt)
